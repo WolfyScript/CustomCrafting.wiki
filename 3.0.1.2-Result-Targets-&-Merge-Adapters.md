@@ -14,9 +14,9 @@ You need to edit your recipe JSON directly!
       "mergeOptions" : [ {
         "slots" : [ 0 ],
         "adapters" : [ {
-          "key" : "wolfyutilities:enchant"
+          "key" : "customcrafting:enchant"
         }, {
-          "key" : "wolfyutilities:enchanted_book"
+          "key" : "customcrafting:enchanted_book"
         } ]
       } ]
     },
