@@ -24,15 +24,19 @@ Here is a small table to compare the versions:
 
 ## Installation
 The most important step is correctly installing the plugin and all its dependencies!  
-Before trying to run CustomCrafting, make sure you have [WolfyUtilities](https://www.curseforge.com/minecraft/bukkit-plugins/wolfyutilities/files) installed! More info here.
-
+Before trying to run CustomCrafting, make sure you have [WolfyUtilities](https://www.curseforge.com/minecraft/bukkit-plugins/wolfyutilities/files) installed!  
+You need to make sure that you are using a compatible Java version too.  
+Since version 1.7.x, CC requires at least Java 16 to run.  
+For other versions, see table below:
 |Minecraft version| Java Version | CustomCrafting | WolfyUtilities |
 | :-------------: | :----------: | :------------: | :------------: |
+| 1.18            | Java 16      | Latest         | Latest         |
 | 1.17.x          | Java 16      | Latest         | Latest         |
-| 1.16.x<br>      | Java 16<br>---------<br>Java8 | Latest<br>---------<br>[1.6.6.0.1](https://www.spigotmc.org/resources/55883/download?version=403951) | Latest<br>---------<br>[1.6.4.2](https://www.spigotmc.org/resources/64124/download?version=400169) |
+| 1.16.x<br>      | Java 16<br>-------------------<br>Java8 | Latest<br>-------------------<br>[1.6.6.0.1](https://www.spigotmc.org/resources/55883/download?version=403951) | Latest<br>-------------------<br>[1.6.4.2](https://www.spigotmc.org/resources/64124/download?version=400169) |
 | 1.15.x          | Java 8       | [1.6.6.0.1](https://www.spigotmc.org/resources/55883/download?version=403951) | [1.6.4.2](https://www.spigotmc.org/resources/64124/download?version=400169) |
 
 To install it, put the jar files of CustomCrafting and WolfyUtilities into your `plugins` folder and start your server. 
 
 ### Minecraft <1.14 notice
-It is recommended to always keep up with the latest Spigot builds and Minecraft updates. CustomCrafting will always try to support the 3 most recent Minecraft versions. That means currently 1.15, 1.16 and 1.17 are supported. The latest version will get most of the features, while older supported versions are limited in features.
+It is recommended to always keep up with the latest Spigot builds and Minecraft updates. CustomCrafting will always try to support the 3 most recent Minecraft versions. That means currently are 1.16, 1.17 and 1.18 actively supported.  
+The latest version will get most of the features, while older supported versions might have limited features.
