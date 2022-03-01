@@ -3,7 +3,7 @@
 ### | [FaQ](./2.-FAQ)
 ### | [Recipes](./3.-Recipes)
 <details>
-<summary><a href="./3.1-Recipe-Types">Settings</a></summary> 
+<summary><a href="./3.-Recipes">Settings</a></summary> 
 
 * [Conditions](./3.2.1.1-Result-Extensions)
 * [Extensions](./3.2.1.1-Result-Extensions)
@@ -19,11 +19,14 @@
 * [Brewing](./3.1.6-Brewing-Recipes)
 * [Cauldron](./3.1.7-Cauldron-Recipes)
 </details>
+<details>
+<summary><a href="./3.2-Advanced-Recipe-Options">Advanced Settings</a></summary> 
 
-* [Advanced Settings](./3.2-Advanced-Recipe-Options)
-  * [Result Options](./3.2.1-Result-Options)
-    * [Extensions](./3.2.1.1-Result-Extensions)
-    * [Target](./3.2.1.2-Result-Extensions)
-  * [Ingredient Options](./3.2.2-Ingredient-Options)
+* [Result Options](./3.2.1-Result-Options)
+  * [Extensions](./3.2.1.1-Result-Extensions)
+  * [Target](./3.2.1.2-Result-Extensions)
+* [Ingredient Options](./3.2.2-Ingredient-Options)
+</details>
+
 ### | [Special Workstations](./4.-Special-Workstation)
 ### | [CustomItems](./5.-CustomItems)
