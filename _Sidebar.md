@@ -2,9 +2,12 @@
 ### | [Read First](./1.-Read-First)
 ### | [FaQ](./2.-FAQ)
 ### | [Recipes](./3.-Recipes)
-* [Settings](./3.-Recipes)
-  * [Conditions](./3.2.1.1-Result-Extensions)
-  * [Extensions](./3.2.1.1-Result-Extensions)
+<details>
+<summary><a href="./3.1-Recipe-Types">Settings</a></summary> 
+
+* [Conditions](./3.2.1.1-Result-Extensions)
+* [Extensions](./3.2.1.1-Result-Extensions)
+</details>
 <details>
 <summary><a href="./3.1-Recipe-Types">Types</a></summary> 
 
