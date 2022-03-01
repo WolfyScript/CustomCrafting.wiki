@@ -2,15 +2,21 @@
 ### | [Read First](./1.-Read-First)
 ### | [FaQ](./2.-FAQ)
 ### | [Recipes](./3.-Recipes)
-* [Settings](./)
-* [Types](./3.1-Recipe-Types)
-  * [Crafting](./3.1.1-Crafting-Recipes)
-  * [Elite Crafting](./3.1.2-Elite-Crafting-Recipes)
-  * [Cooking/Smelting](./3.1.3-Cooking-Recipes)
-  * [Smithing](./3.1.4-Smithing-Recipes)
-  * [Anvil](./3.1.5-Anvil-Recipes)
-  * [Brewing](./3.1.6-Brewing-Recipes)
-  * [Cauldron](./3.1.7-Cauldron-Recipes)
+* [Settings](./3.-Recipes)
+  * [Conditions](./3.2.1.1-Result-Extensions)
+  * [Extensions](./3.2.1.1-Result-Extensions)
+<details>
+<summary><a href="./3.1-Recipe-Types">Types</a></summary> 
+
+* [Crafting](./3.1.1-Crafting-Recipes)
+* [Elite Crafting](./3.1.2-Elite-Crafting-Recipes)
+* [Cooking/Smelting](./3.1.3-Cooking-Recipes)
+* [Smithing](./3.1.4-Smithing-Recipes)
+* [Anvil](./3.1.5-Anvil-Recipes)
+* [Brewing](./3.1.6-Brewing-Recipes)
+* [Cauldron](./3.1.7-Cauldron-Recipes)
+</details>
+
 * [Advanced Settings](./3.2-Advanced-Recipe-Options)
   * [Result Options](./3.2.1-Result-Options)
     * [Extensions](./3.2.1.1-Result-Extensions)
