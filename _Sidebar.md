@@ -1,7 +1,7 @@
 ### | [Home](./Home)
 ### | [Read First](./1.-Read-First)
 * Performance
-* Terms
+* Terminology
 ### | [FaQ](./2.-FAQ)
 ### | [Recipes](./3.-Recipes)
 * **Save & Register location**  
