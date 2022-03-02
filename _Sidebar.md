@@ -3,11 +3,18 @@
 ### | [FaQ](./2.-FAQ)
 ### | [Recipes](./3.-Recipes)
 <details>
-<summary><b><a href="./3.-Recipes">Common Settings</a></b></summary> 
+<summary><b><a href="./Recipe-|-Common-Settings">Common Settings</a></b></summary> 
 
 * Result
 * Ingredients
 * Conditions
+  * World
+  * Biome
+  * Permission
+  * Weather
+  * Experience Level
+  * Player Scoreboard
+  * Advancement
 * Recipe Group
 * Hide Recipe
 * Priority
@@ -24,7 +31,7 @@
 * [Cauldron](./3.1.7-Cauldron-Recipes)
 </details>
 <details>
-<summary><b><a href="./3.2-Advanced-Recipe-Options">Advanced Settings</a></b></summary> 
+<summary><b><a href="./3.2-Advanced-Recipe-Options">Advanced (JSON) Settings</a></b></summary> 
 
 * [Ingredient Options](./3.2.2-Ingredient-Options)
   * Tags
