@@ -22,6 +22,7 @@
 <details>
 <summary><b><a href="./3.2-Advanced-Recipe-Options">Advanced Settings</a></b></summary> 
 
+* [Ingredient Options](./3.2.2-Ingredient-Options)
 * [Result Options](./3.2.1-Result-Options)
   * [Extensions](./3.2.1.1-Result-Extensions)
     * Included Extensions
@@ -37,7 +38,6 @@
       * [Echanted Book](./Merge-Adapter-|-Enchanted-Book)
       * [Firework Rocket](./Merge-Adapter-|-Firework-Rocket)
       * [PlaceholderAPI](./Merge-Adapter-|-PlaceholderAPI)
-* [Ingredient Options](./3.2.2-Ingredient-Options)
 </details>
 
 ### | [Special Workstations](./4.-Special-Workstation)
