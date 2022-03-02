@@ -34,11 +34,11 @@
 <details>
 <summary><b><a href="./3.2-Advanced-Recipe-Options">Advanced (JSON) Settings</a></b></summary> 
 
-* [Ingredient Options](./3.2.2-Ingredient-Options)
+* [Ingredient Options](./Recipe-|-Ingredient)
   * Tags
   * Replace with Remains
   * Allow Empty Ingredient
-* [Result Options](./3.2.1-Result-Options)
+* [Result Options](./Recipe-|-Result)
   * Tags
   * [Extensions](./3.2.1.1-Result-Extensions)
     * Included Extensions
