@@ -5,8 +5,12 @@
 <details>
 <summary><b><a href="./3.-Recipes">Common Settings</a></b></summary> 
 
-* [Conditions](./3.2.1.1-Result-Extensions)
-* [Extensions](./3.2.1.1-Result-Extensions)
+* Result
+* Ingredients
+* Conditions
+* Recipe Group
+* Hide Recipe
+* Priority
 </details>
 <details>
 <summary><b><a href="./3.1-Recipe-Types">Types</a></b></summary>
@@ -23,7 +27,11 @@
 <summary><b><a href="./3.2-Advanced-Recipe-Options">Advanced Settings</a></b></summary> 
 
 * [Ingredient Options](./3.2.2-Ingredient-Options)
+  * Tags
+  * Replace with Remains
+  * Allow Empty Ingredient
 * [Result Options](./3.2.1-Result-Options)
+  * Tags
   * [Extensions](./3.2.1.1-Result-Extensions)
     * Included Extensions
       * [Command](./Result-Extension-|-Command)
