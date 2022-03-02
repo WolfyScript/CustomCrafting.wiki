@@ -3,7 +3,7 @@
 ### | [FaQ](./2.-FAQ)
 ### | [Recipes](./3.-Recipes)
 <details>
-<summary><a href="./3.-Recipes">Settings</a></summary> 
+<summary><a href="./3.-Recipes">Common Settings</a></summary> 
 
 * [Conditions](./3.2.1.1-Result-Extensions)
 * [Extensions](./3.2.1.1-Result-Extensions)
