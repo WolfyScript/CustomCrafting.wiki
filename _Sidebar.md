@@ -1,5 +1,7 @@
 ### | [Home](./Home)
 ### | [Read First](./1.-Read-First)
+* Performance
+* Terms
 ### | [FaQ](./2.-FAQ)
 ### | [Recipes](./3.-Recipes)
 * **Save & Register location**  
@@ -59,5 +61,7 @@
   </details>
 
 ### | [Special Workstations](./4.-Special-Workstation)
+* Advanced Crafting Table
+* Elite Crafting Table
 ### | [Recipe Book](./Recipe-Book)
 ### | [CustomItems](./5.-CustomItems)
