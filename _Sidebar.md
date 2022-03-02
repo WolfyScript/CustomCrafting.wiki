@@ -3,13 +3,13 @@
 ### | [FaQ](./2.-FAQ)
 ### | [Recipes](./3.-Recipes)
 <details>
-<summary><a href="./3.-Recipes">Common Settings</a></summary> 
+<summary><b><a href="./3.-Recipes">Common Settings</a></b></summary> 
 
 * [Conditions](./3.2.1.1-Result-Extensions)
 * [Extensions](./3.2.1.1-Result-Extensions)
 </details>
 <details>
-<summary><a href="./3.1-Recipe-Types">Types</a></summary>
+<summary><b><a href="./3.1-Recipe-Types">Types</a></b></summary>
 
 * [Crafting](./3.1.1-Crafting-Recipes)
 * [Elite Crafting](./3.1.2-Elite-Crafting-Recipes)
@@ -20,10 +20,15 @@
 * [Cauldron](./3.1.7-Cauldron-Recipes)
 </details>
 <details>
-<summary><a href="./3.2-Advanced-Recipe-Options">Advanced Settings</a></summary> 
+<summary><b><a href="./3.2-Advanced-Recipe-Options">Advanced Settings</a></b></summary> 
 
 * [Result Options](./3.2.1-Result-Options)
   * [Extensions](./3.2.1.1-Result-Extensions)
+    * Included Extensions
+      * [Command](./Result-Extension-|-Command)
+      * [Sound](./Result-Extension-|-Sound)
+      * [Advancement](./Result-Extension-|-Advancement)
+      * [MythicMobs](./Result-Extension-|-MythicMobs)
   * [Target](./3.2.1.2-Result-Extensions)
     * Merge Adapters
       * [Damage](./Merge-Adapter-|-Damage)
