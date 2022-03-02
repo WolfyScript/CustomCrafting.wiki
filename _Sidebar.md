@@ -15,6 +15,7 @@
   * Experience Level
   * Player Scoreboard
   * Advancement
+  * Advanced Crafting Table
 * Recipe Group
 * Hide Recipe
 * Priority
@@ -56,4 +57,5 @@
 </details>
 
 ### | [Special Workstations](./4.-Special-Workstation)
+### | [Recipe Book]()
 ### | [CustomItems](./5.-CustomItems)
