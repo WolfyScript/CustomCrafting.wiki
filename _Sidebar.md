@@ -9,7 +9,7 @@
 * [Extensions](./3.2.1.1-Result-Extensions)
 </details>
 <details>
-<summary><a href="./3.1-Recipe-Types">Types</a></summary> 
+<summary><a href="./3.1-Recipe-Types">Types</a></summary>
 
 * [Crafting](./3.1.1-Crafting-Recipes)
 * [Elite Crafting](./3.1.2-Elite-Crafting-Recipes)
@@ -25,6 +25,13 @@
 * [Result Options](./3.2.1-Result-Options)
   * [Extensions](./3.2.1.1-Result-Extensions)
   * [Target](./3.2.1.2-Result-Extensions)
+    * Merge Adapters
+      * [Damage](./Merge-Adapter-|-Damage)
+      * [Display Name](./Merge-Adapter-|-Display-Name)
+      * [Enchantments](./Merge-Adapter-|-Enchantments)
+      * [Echanted Book](./Merge-Adapter-|-Enchanted-Book)
+      * [Firework Rocket](./Merge-Adapter-|-Firework-Rocket)
+      * [PlaceholderAPI](./Merge-Adapter-|-PlaceholderAPI)
 * [Ingredient Options](./3.2.2-Ingredient-Options)
 </details>
 
