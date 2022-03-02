@@ -57,5 +57,5 @@
 </details>
 
 ### | [Special Workstations](./4.-Special-Workstation)
-### | [Recipe Book]()
+### | [Recipe Book](./Recipe-Book)
 ### | [CustomItems](./5.-CustomItems)
