@@ -6,7 +6,7 @@
 ### | [Recipes](./3.-Recipes)
 * **Save & Register location**  
 * <details>
-  <summary><b><a href="./Recipe-|-Common-Settings">Common Settings</a></b></summary> 
+  <summary><b><a href="./Recipe-|-Settings">Settings</a></b></summary> 
   
   * Result
   * Ingredients
