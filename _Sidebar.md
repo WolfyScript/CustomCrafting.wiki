@@ -8,14 +8,14 @@
 * Result
 * Ingredients
 * Conditions
-  * World
-  * Biome
-  * Permission
-  * Weather
-  * Experience Level
-  * Player Scoreboard
-  * Advancement
-  * Advanced Crafting Table
+  * [World](./Condition-|-World)
+  * [Biome](./Condition-|-Biome)
+  * [Permission](./Condition-|-Permission)
+  * [Weather](./Condition-|-Weather)
+  * [Experience Level](./Condition-|-Experience-Level)
+  * [Player Scoreboard](./Condition-|-Player-Scoreboard)
+  * [Advancement](./Condition-|-Advancement)
+  * [Advanced Crafting Table](./Condition-|-Advanced-Crafting-Table)
 * Recipe Group
 * Hide Recipe
 * Priority
