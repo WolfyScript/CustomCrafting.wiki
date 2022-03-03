@@ -18,7 +18,7 @@ The Tags Button will open the Tag settings to configure the tags and choose from
 # JSON
 ```json5
 {
-    "items" : [ ],
+    "items" : [ /* Items to use as the result (See weighted results below) */ ],
     "tags" : [ /* Item tags that are added to the list of items */ ],
     "extensions" : [ /* Run extensions when the recipe is completed */ ],
     "target" : { /* Target specific recipe slots and manipulate the result */ }
