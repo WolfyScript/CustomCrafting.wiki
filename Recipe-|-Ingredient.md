@@ -23,7 +23,6 @@ For example, lava/water/milk buckets will be replaced with empty buckets.
 Enabled by default.  
 
 ## Allow Empty Ingredient
-Must be configured inside the config `allowEmpty`. Default is `false`.  
 Can be enabled to mark the Ingredient as optional, and may be empty when crafting.  
-A use case could be to create complex recipes together with Result Merge Adapters, that wouldn't otherwise  be possible. 
-Please use this option carefully, it is very likely to interfere with other recipes of yours!  
+A use case could be to create complex recipes, that wouldn't otherwise be possible, together with Result Merge Adapters.  
+Please use this option carefully, it is very likely to interfere with other recipes!  
