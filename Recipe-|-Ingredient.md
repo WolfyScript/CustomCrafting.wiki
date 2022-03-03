@@ -7,6 +7,9 @@ To set multiple items, you can `shift + right-click` on the ingredient slot, and
 Tags are groups of items for easier management of recipes.  
 The Tags Button will open the Tag settings to configure the tags and choose from a list of tags.
 
+<br/>
+<br/>
+
 # JSON
 ```json5
 {
