@@ -12,8 +12,8 @@ The Tags Button will open the Tag settings to configure the tags and choose from
 {
     "replaceWithRemains" : true,
     "allowEmpty" : false,
-    "items" : [],
-    "tags" : []
+    "items" : [ /* Items that can be used in the ingredient slot */ ],
+    "tags" : [ /* Item tags that are added to the list of items */ ],
 }
 ```
 
