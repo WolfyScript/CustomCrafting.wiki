@@ -36,7 +36,7 @@
   * [Cauldron](./3.1.7-Cauldron-Recipes)
   </details>
 * <details>
-  <summary><b><a href="./3.2-Advanced-Recipe-Options">Advanced Settings (JSON)</a></b></summary> 
+  <summary><b><a href="./Advanced-Recipe-Options">Advanced Settings (JSON)</a></b></summary> 
 
   * [Ingredient Options](./Recipe-|-Ingredient)
     * Tags
