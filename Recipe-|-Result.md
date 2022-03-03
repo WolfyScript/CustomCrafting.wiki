@@ -71,7 +71,8 @@ These settings allow you to manipulate the result depending on the ingredient/s.
                     }, 
                     {
                         "key" : "customcrafting:enchanted_book"
-                    } 
+                    },
+                    //...more adapters 
                 ]
             },
             //...more merge options. e.g. to target other slot combinations 
