@@ -16,17 +16,18 @@ The Tags Button will open the Tag settings to configure the tags and choose from
 <br/><br/>
 
 # JSON
-```json
+```json5
 {
     "items" : [ ],
-    "tags" : [ ],
-    "extensions" : [ ]
+    "tags" : [ /* Item tags that are added to the list of items */ ],
+    "extensions" : [ /* Run extensions when the recipe is completed */ ],
+    "target" : { /* Target specific recipe slots and manipulate the result */ }
 }
 ```
 For tags, you need to use the format `minecraft:<tag_name>`. See [here](https://minecraft.fandom.com/wiki/Tag#Items) for a list of tag names! You can only use item tags!
 
 ## Extensions 
-They allow you to further enhance the result with commands or custom code that is run on craft.  
+They allow you to further enhance the result with actions that are run when the recipe is completed.  
 Due to their complexity, they need to be configured in the config.  
 [More info about Result Extentions](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Result-Extensions). 
 
