@@ -19,6 +19,8 @@
   * **Save & Register location**
   * **Result**
   * **Ingredients**
+  * **Recipe Group**
+  * **Hide Recipe**
   * **Conditions**
     * [World](./Condition-|-World)
     * [Biome](./Condition-|-Biome)
@@ -28,8 +30,6 @@
     * [Player Scoreboard](./Condition-|-Player-Scoreboard)
     * [Advancement](./Condition-|-Advancement)
     * [Advanced Crafting Table](./Condition-|-Advanced-Crafting-Table)
-  * **Recipe Group**
-  * **Hide Recipe**
   * **Priority**
 * <details>
   <summary><b><a href="./Recipe-|-Advanced-Settings-(JSON)">Advanced Settings (JSON)</a></b></summary> 
