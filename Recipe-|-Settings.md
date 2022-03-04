@@ -1,6 +1,14 @@
 These settings are available for all types of recipes.  
 Some recipes like Stonecutter & Campfire recipes might not access to conditions and such, but most of the settings can be configured for all recipe types. 
 
+## Save & Register location
+Each Recipe is saved in the data folder under the specified folder.  
+Path: `CustomCrafting/data/<folder>/recipes/<recipe_key>.json`  
+(The key may also contain subfolders to further structure the recipes)  
+
+Each recipe created in CustomCrafting is registered into the registry under the plugins' namespace, to prevent conflicts with other plugins, that may register recipes too.  
+Namespaced Key: `customcrafting:<folder>/<recipe_key>`
+
 ## Result
 Every recipe type will probably have some kind of Result output slot.  
 In the creator that slot might look simple, you can place in an item, or take one out etc.  
