@@ -2,16 +2,13 @@
   <img src="https://i.imgur.com/wLHwJ1c.png" alt="CustomCrafting" />
 </div>
 
-**Welcome to the CustomCrafting wiki!**
-
-This is the new wiki and is still being worked on.  
-
-While this is still being worked on, you can get the info on the [**current Wiki**](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki).
+# Welcome to the CustomCrafting Wiki
 
 ## Editions
-CustomCrafting at its base is open-source, so there is nothing preventing you from building it yourself (Only if you know what you are doing!),<br> but please remember that this and other projects are a lot of work, and I am happy about any donation.<br>
-Through donating, you get access to frequent pre-build jars and priority support (if necessary, like if there are lots of issues, etc.).<br>
-The way you would like to support my projects depends on your choice. Either via a one time donation on Spigot, monthly pledge on Patreon, or even both, you decide.<br>
+CustomCrafting at its base is open-source, so if you know how, there is nothing preventing you from building it yourself.  
+Please remember that this and other projects are a lot of work, and I am happy about any donation.  
+Through donating, you get access to frequent pre-build jars and priority support (if necessary, like if there are lots of issues, etc.).  
+The way you would like to support my projects depends on your choice. Either via a one time donation on Spigot, monthly pledge on Patreon, or even both, you can decide.<br>
 
 Here is a small table to compare the versions:
 |           | Free | Premium <br>(Spigot) | Premium <br>(Patreon) | Build-It-Yourself |
