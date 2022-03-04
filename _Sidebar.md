@@ -44,6 +44,7 @@
     * Allow Empty Ingredient
   * [**Result Options**](./Recipe-|-Result)
     * Tags
+
     * <details><summary><b><a href="./3.2.1.1-Result-Extensions">Extensions</a></b></summary>
 
         * [Command](./Result-Extension-|-Command)
