@@ -22,24 +22,23 @@
   * **Ingredients**
   * **Recipe Group**
   * **Hide Recipe**
-  * <details><summary><b>Conditions</b></summary>
+  * <details>
+    <summary><b>Conditions</b></summary>
+    <ul>
+      <li><a href="./Condition-|-World">World</a></li>
+      <li><a href="./Condition-|-Biome">Biome</a></li>
+      <li><a href="./Condition-|-Permission">Permission</a></li>
+      <li><a href="./Condition-|-Weather">Weather</a></li>
+      <li><a href="./Condition-|-Experience-Level">Experience Level</a></li>
+      <li><a href="./Condition-|-Player-Scoreboard">Player Scoreboard</a></li>
+      <li><a href="./Condition-|-Advancement">Advancement</a></li>
+      <li><a href="./Condition-|-Advanced-Crafting-Table">Advanced Crafting Table</a></li>
+    </ul></details>  
 
-    * [World](./Condition-|-World)
-    * [Biome](./Condition-|-Biome)
-    * [Permission](./Condition-|-Permission)
-    * [Weather](./Condition-|-Weather)
-    * [Experience Level](./Condition-|-Experience-Level)
-    * [Player Scoreboard](./Condition-|-Player-Scoreboard)
-    * [Advancement](./Condition-|-Advancement)
-    * [Advanced Crafting Table](./Condition-|-Advanced-Crafting-Table)</details>
-    * **Priority**
+  * **Priority**
 
-
-
-
-
-  * [**Advanced Settings (JSON)**](./Recipe-|-Advanced-Settings-(JSON))
-    * [**Ingredient Options**](./Recipe-|-Ingredient)
+* [**Advanced Settings (JSON)**](./Recipe-|-Advanced-Settings-(JSON))
+  * [**Ingredient Options**](./Recipe-|-Ingredient)
     * Tags
     * Replace with Remains
     * Allow Empty Ingredient
