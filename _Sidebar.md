@@ -5,19 +5,19 @@
 * Performance
 * Terminology
 ## | [FaQ](./2.-FAQ)
-## | Recipes
+# | Recipes
 ### Types
-* **Types**
-  * [Crafting](./Crafting-Recipes)
-  * [Elite Crafting](./Elite-Crafting-Recipes)
-  * [Cooking/Smelting](./Cooking-Recipes)
-  * [Smithing](./Smithing-Recipes)
-  * [Anvil](./Anvil-Recipes)
-  * [Brewing](./Brewing-Recipes)
-  * [Cauldron](./Cauldron-Recipes)
-  * [Grindstone](./Grindstone-Recipes)
-  * [Stonecutter](./Stonecutter-Recipes)
-* [**Settings**](./Recipe-|-Settings)
+* [Crafting](./Crafting-Recipes)
+* [Elite Crafting](./Elite-Crafting-Recipes)
+* [Cooking/Smelting](./Cooking-Recipes)
+* [Smithing](./Smithing-Recipes)
+* [Anvil](./Anvil-Recipes)
+* [Brewing](./Brewing-Recipes)
+* [Cauldron](./Cauldron-Recipes)
+* [Grindstone](./Grindstone-Recipes)
+* [Stonecutter](./Stonecutter-Recipes)
+
+### [**Settings**](./Recipe-|-Settings)
   * **Save & Register location**
   * **Result**
   * **Ingredients**
