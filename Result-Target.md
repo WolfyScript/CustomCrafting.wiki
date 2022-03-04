@@ -35,4 +35,13 @@ Each merge option consists of:
 `slots` – The slots to target in the recipe.  
 `adapters` – The adapters to use for the selected slots.  
 
-# Adapters
+# Included Adapters
+* [Damage](./Merge-Adapter-|-Damage)
+* [Display Name](./Merge-Adapter-|-Display-Name)
+* [Enchantments](./Merge-Adapter-|-Enchantments)
+* [Echanted Book](./Merge-Adapter-|-Enchanted-Book)
+* [Firework Rocket](./Merge-Adapter-|-Firework-Rocket)
+* [PlaceholderAPI](./Merge-Adapter-|-PlaceholderAPI)
+
+# Custom Adapter
+TODO
