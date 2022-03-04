@@ -1,12 +1,9 @@
-With the Target feature, you can target specific ingredients of a recipe and use adapters to merge specific ItemMeta/NBT into the resulting ItemStack.
+Result Targets target specified ingredient slots in the recipe and merge specific NBT into the result.  
 
-Everything works on a modular basis, which means you can select which adapters to use and you can even code and register your own adapters to merge custom nbt, etc.  
+This makes it possible to handle variable NBT tags in recipes that should have an impact on the result, without creating hundreds (or thousands) of variations of a recipe, or coding your own complex recipe.  
+That can be enchantments that should be applied from a book to the result, item repair, or an item name that should be transferred to the result.   
 
-
-## How to use
-
-There is no GUI for this feature as it is way too complex.  
-You need to edit your recipe JSON directly!  
+If the included merge adapters are not enough, you can also code and register your own.
 
 ```json5
 "result" : {
@@ -31,12 +28,9 @@ You need to edit your recipe JSON directly!
 }
 ```
 In the recipe config, you need to add the `target` field to your result.  
-Inside that target, you add the `mergeOptions` array field.  
+Inside that target, you need to add the `mergeOptions` array field.  
 
 Now you are able to set as many MergeOptions as you want.   
-Each option consists of:  
-`slots`: Target specific slots of the **recipe**.  
-`adapters`: The adapters to use for the selected slots.  
-
-This example only targets the first ingredient of the recipe and will merge all the enchantments into the result. 
-And if the ingredient is an Enchanted Book it will also do the same with the enchantments included in the book.
+Each merge option consists of:  
+`slots` – The slots to target in the recipe.  
+`adapters` – The adapters to use for the selected slots.  
