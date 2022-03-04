@@ -32,22 +32,20 @@
     * [Advancement](./Condition-|-Advancement)
     * [Advanced Crafting Table](./Condition-|-Advanced-Crafting-Table)
   * **Priority**
-* <details>
-  <summary><b><a href="./Recipe-|-Advanced-Settings-(JSON)">Advanced Settings (JSON)</a></b></summary> 
-
-  * [Ingredient Options](./Recipe-|-Ingredient)
+* [**Advanced Settings (JSON)**](./Recipe-|-Advanced-Settings-(JSON))
+  * [**Ingredient Options**](./Recipe-|-Ingredient)
     * Tags
     * Replace with Remains
     * Allow Empty Ingredient
-  * [Result Options](./Recipe-|-Result)
+  * [**Result Options**](./Recipe-|-Result)
     * Tags
-    * [Extensions](./3.2.1.1-Result-Extensions)
+    * [**Extensions**](./3.2.1.1-Result-Extensions)
       * Included Extensions
         * [Command](./Result-Extension-|-Command)
         * [Sound](./Result-Extension-|-Sound)
         * [Advancement](./Result-Extension-|-Advancement)
         * [MythicMobs](./Result-Extension-|-MythicMobs)
-    * [Target](./Result-Target)
+    * [**Target**](./Result-Target)
       * Merge Adapters
         * [Damage](./Merge-Adapter-|-Damage)
         * [Display Name](./Merge-Adapter-|-Display-Name)
@@ -55,7 +53,6 @@
         * [Echanted Book](./Merge-Adapter-|-Enchanted-Book)
         * [Firework Rocket](./Merge-Adapter-|-Firework-Rocket)
         * [PlaceholderAPI](./Merge-Adapter-|-PlaceholderAPI)
-  </details>
 
 ### | [Special Workstations](./4.-Special-Workstation)
 * Advanced Crafting Table
