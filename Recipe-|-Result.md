@@ -73,7 +73,7 @@ They allow you to further enhance the result with actions that are run when the 
     ]
 }
 ```
-[**More info about Result Extensions**](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Result-Extensions). 
+[**More info about Result Extensions**](./Result-Extensions). 
 
 ## Target
 These settings allow you to manipulate the result depending on the ingredient/s. You can target specific Ingredients and merge their NBT together into the resulting item.
