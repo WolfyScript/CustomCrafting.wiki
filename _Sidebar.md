@@ -1,10 +1,10 @@
-### | [Home](./Home)
+## | [Home](./Home)
 * Editions
 * Installation
-### | [Read First](./1.-Read-First)
+## | [Read First](./1.-Read-First)
 * Performance
 * Terminology
-### | [FaQ](./2.-FAQ)
+## | [FaQ](./2.-FAQ)
 ## | Recipes
 * **Types**
   * [Crafting](./Crafting-Recipes)
@@ -64,10 +64,10 @@
       </details>
 
 ------
-### | [Special Workstations](./4.-Special-Workstation)
+## | [Special Workstations](./4.-Special-Workstation)
 * Advanced Crafting Table
 * Elite Crafting Table
-### | [Recipe Book](./Recipe-Book)
+## | [Recipe Book](./Recipe-Book)
 * Custom Recipe Book
 * Vanilla Recipe Book
-### | [CustomItems](./5.-CustomItems)
+## | [CustomItems](./5.-CustomItems)
