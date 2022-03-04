@@ -26,3 +26,59 @@ The normal recipes and advanced recipes are created via the same GUI.
 
 ## Advanced Crafting Table Setting
 For crafting recipes you can enable the advanced option. This option allows the recipe to be crafted inside the Advanced Crafting Table only.
+
+<br>
+<br>
+
+# JSON structure
+
+## Shapeless
+```json5
+{
+    "@type" : "customcrafting:crafting_shapeless",
+    "group" : "",
+    "hidden" : false,
+    "vanillaBook" : false,
+    "priority" : "NORMAL",
+    "checkNBT" : true,
+    "conditions" : {
+        "values" : [ /* Conditions */ ]
+    },
+    "result" : { /* Result settings */ },
+    "ingredients" : [ 
+        {
+          //Ingredient settings
+        }, 
+        //...ingredients
+    ]
+}
+```
+
+## Shaped
+
+```json5
+{
+  "@type" : "customcrafting:crafting_shaped",
+  "group" : "",
+  "hidden" : false,
+  "vanillaBook" : false,
+  "priority" : "NORMAL",
+  "checkNBT" : true,
+  "conditions" : {
+    "values" : [ /* Conditions */ ]
+  },
+  "result" : { /* Result settings */ },
+  "symmetry" : {
+    "horizontal" : false,
+    "vertical" : false,
+    "rotate" : false
+  },
+  //Shape that represents the 3×3 grid.
+  //Use spaces for empty slots. Rows and Columns, that are completely empty
+  //can be left out.
+  "shape" : [ "123", "456", "789" ],
+  "ingredients" : {
+    "<key_in_shape>": { /* Ingredient settings */ }
+  }
+}
+```
