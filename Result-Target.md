@@ -34,3 +34,5 @@ Now you are able to set as many MergeOptions as you want.
 Each merge option consists of:  
 `slots` – The slots to target in the recipe.  
 `adapters` – The adapters to use for the selected slots.  
+
+# Adapters
