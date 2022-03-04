@@ -41,7 +41,7 @@ In this menu, you see all the conditions that are currently applied to the recip
 Once you have conditions applied you can click on them on the top and configure them.  
 <img alt="Conditions overview & Settings" width=300 src="https://user-images.githubusercontent.com/41468455/156800362-c4635483-5bd9-442d-be1c-fc2f7395d0e1.png"/>
 
-Via the “Add Conditions” menu (Yes, the image says “Add Categories” :D) you can select the conditions you would like to add to your recipe. 
+Via the “Add Conditions” menu (Yes, the image says “Add Categories” :D) you can select the conditions you would like to add to your recipe.  
 <img alt="Conditions add menu" width=300 src="https://user-images.githubusercontent.com/41468455/156800370-26e6d4a2-e41b-48bd-9d30-20ae44c3e131.png"/>
 
 
