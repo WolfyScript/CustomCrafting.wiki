@@ -8,20 +8,27 @@ Everything works on a modular basis, which means you can select which adapters t
 There is no GUI for this feature as it is way too complex.  
 You need to edit your recipe JSON directly!  
 
-```json
+```json5
 "result" : {
     "target" : {
-      "mergeOptions" : [ {
-        "slots" : [ 0 ],
-        "adapters" : [ {
-          "key" : "customcrafting:enchant"
-        }, {
-          "key" : "customcrafting:enchanted_book"
-        } ]
-      } ]
-    },
-    ...
-  },
+        "mergeOptions" : [ 
+            {
+                "slots" : [ 0 ], //The slots to target
+                "adapters" : [ 
+                    {
+                        "key" : "customcrafting:enchant"
+                    }, 
+                    {
+                        "key" : "customcrafting:enchanted_book"
+                    }
+                    //...optional more adapters 
+                ]
+            }
+            //...optional other merge options 
+        ]
+    }
+    //...other result options
+}
 ```
 In the recipe config, you need to add the `target` field to your result.  
 Inside that target, you add the `mergeOptions` array field.  
