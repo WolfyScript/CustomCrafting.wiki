@@ -67,4 +67,6 @@
 * Advanced Crafting Table
 * Elite Crafting Table
 ### | [Recipe Book](./Recipe-Book)
+* Custom Recipe Book
+* Vanilla Recipe Book
 ### | [CustomItems](./5.-CustomItems)
