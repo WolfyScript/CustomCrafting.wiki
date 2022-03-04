@@ -43,19 +43,24 @@
   * [**Result Options**](./Recipe-|-Result)
     * Tags
     * [**Extensions**](./3.2.1.1-Result-Extensions)
-      * Included Extensions
+      * <details><summary>Included Extensions</summary>
+
         * [Command](./Result-Extension-|-Command)
         * [Sound](./Result-Extension-|-Sound)
         * [Advancement](./Result-Extension-|-Advancement)
         * [MythicMobs](./Result-Extension-|-MythicMobs)
+      </details>
+
     * [**Target**](./Result-Target)
-      * Merge Adapters
+      * <details><summary>Included Adapters</summary>
+
         * [Damage](./Merge-Adapter-|-Damage)
         * [Display Name](./Merge-Adapter-|-Display-Name)
         * [Enchantments](./Merge-Adapter-|-Enchantments)
         * [Echanted Book](./Merge-Adapter-|-Enchanted-Book)
         * [Firework Rocket](./Merge-Adapter-|-Firework-Rocket)
         * [PlaceholderAPI](./Merge-Adapter-|-PlaceholderAPI)
+      </details>
 
 ### | [Special Workstations](./4.-Special-Workstation)
 * Advanced Crafting Table
