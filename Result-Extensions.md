@@ -1,7 +1,8 @@
-Extensions can be executed on crafting, smelting, and more recipe types. <br>
-They need to be configured inside the config file of the recipe due to their complexity.
+Extensions run actions when a recipe is completed.  
+A player is not required for actions to execute, that means they can be executed by crafting, cooking/smelting, smithing, anvil, brewing, and cauldron recipes.  
+The recipes that do not support extensions are Stonecutter and Campfire recipes.
 
-They are added to the extension array in the result options.
+# JSON Structure
 ```json5
 {
     "extensions" : [
@@ -18,21 +19,20 @@ They are added to the extension array in the result options.
     //Other result settings
 }
 ```
+Each Extension has its unique NamespacedKey (`key`) that specifies the type.  
+It is possible to have multiple entries of the same type in the `extensions` array.   
 
-Each Extension has its unique NamespacedKey that identifies which one to use. <br>You can have as many extensions with the same key as you need so that you can use the same extension with different settings.<br>
-Common options that every extension has, are outer_radius and inner_radius. <br>They are used to configure the affected area, like in which players are detected or where to spawn mobs for example. The implementation depends mainly on the extensions.
-```json
-{
-  "key": "namespace:key",
-  "outer_radius": [0.0, 0.0, 0.0],
-  "inner_radius": [0.0, 0.0, 0.0],
-  ...
-}
-```
+`outer_radius` and `inner_radius` are available for every type of extension.  
+They are usually used to specify the area around the location, where the recipe was executed.  
+That area can be used to find players, spawn mobs, etc.  
+The implementation solely depends on the type of extension.
 
 # Included Extensions
+* [Command](./Result-Extension-|-Command)
+* [Sound](./Result-Extension-|-Sound)
+* [Advancement](./Result-Extension-|-Advancement)
+* [MythicMobs](./Result-Extension-|-MythicMobs)
 
-<br>
 <br>
 
 # Custom Extensions
