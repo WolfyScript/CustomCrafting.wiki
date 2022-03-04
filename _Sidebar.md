@@ -6,6 +6,7 @@
 * Terminology
 ## | [FaQ](./2.-FAQ)
 ## | Recipes
+### Types
 * **Types**
   * [Crafting](./Crafting-Recipes)
   * [Elite Crafting](./Elite-Crafting-Recipes)
