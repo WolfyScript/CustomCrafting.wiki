@@ -25,7 +25,7 @@ It is possible to have multiple entries of the same type in the `extensions` arr
 `outer_radius` and `inner_radius` are available for every type of extension.  
 They are usually used to specify the area around the location, where the recipe was executed.  
 That area can be used to find players, spawn mobs, etc.  
-The implementation solely depends on the type of extension.
+The implementation depends solely on the type of extension.
 
 # Included Extensions
 * [Command](./Result-Extension-|-Command)
