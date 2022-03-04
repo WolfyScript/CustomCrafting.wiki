@@ -22,7 +22,6 @@
   * **Ingredients**
   * **Recipe Group**
   * **Hide Recipe**
-  * **Priority**
   * <details><summary><b>Conditions</b></summary>
 
     * [World](./Condition-|-World)
@@ -33,9 +32,14 @@
     * [Player Scoreboard](./Condition-|-Player-Scoreboard)
     * [Advancement](./Condition-|-Advancement)
     * [Advanced Crafting Table](./Condition-|-Advanced-Crafting-Table)</details>
+    * **Priority**
 
-* [**Advanced Settings (JSON)**](./Recipe-|-Advanced-Settings-(JSON))
-  * [**Ingredient Options**](./Recipe-|-Ingredient)
+
+
+
+
+  * [**Advanced Settings (JSON)**](./Recipe-|-Advanced-Settings-(JSON))
+    * [**Ingredient Options**](./Recipe-|-Ingredient)
     * Tags
     * Replace with Remains
     * Allow Empty Ingredient
