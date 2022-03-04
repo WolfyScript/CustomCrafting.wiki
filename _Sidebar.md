@@ -3,8 +3,7 @@
 * Performance
 * Terminology
 ### | [FaQ](./2.-FAQ)
-### | [Recipes](./3.-Recipes)
-* **Save & Register location**
+### | Recipes
 * **Types**
   * [Crafting](./Crafting-Recipes)
   * [Elite Crafting](./Elite-Crafting-Recipes)
@@ -15,6 +14,7 @@
   * [Cauldron](./Cauldron-Recipes)
 
 * [**Settings**](./Recipe-|-Settings)
+  * **Save & Register location**
   * Result
   * Ingredients
   * Conditions
