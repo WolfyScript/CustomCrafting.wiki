@@ -5,7 +5,7 @@
 * Performance
 * Terminology
 ### | [FaQ](./2.-FAQ)
-### | Recipes
+## | Recipes
 * **Types**
   * [Crafting](./Crafting-Recipes)
   * [Elite Crafting](./Elite-Crafting-Recipes)
@@ -63,6 +63,7 @@
         * [PlaceholderAPI](./Merge-Adapter-|-PlaceholderAPI)
       </details>
 
+------
 ### | [Special Workstations](./4.-Special-Workstation)
 * Advanced Crafting Table
 * Elite Crafting Table
