@@ -2,15 +2,20 @@ Extensions can be executed on crafting, smelting, and more recipe types. <br>
 They need to be configured inside the config file of the recipe due to their complexity.
 
 They are added to the extension array in the result options.
-```json
-"result": {
-    "items": [],
-    "tags": [],
-    "extensions": [
-        { }, 
-        { },
-        ...
-    ]
+```json5
+{
+    "extensions" : [
+        {   
+            //The type of the extension
+            "key": "<namespace>:<key>", 
+            //The range of the action (see type specific implementation)
+            "outer_radius": [0.0, 0.0, 0.0],
+            "inner_radius": [0.0, 0.0, 0.0],
+            //...other type specific settings
+        },
+        //more extensions
+    ],
+    //Other result settings
 }
 ```
 
