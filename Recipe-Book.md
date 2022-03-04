@@ -2,7 +2,10 @@
 By default, it automatically adds all custom recipes to the “Recipes” Category in the Recipe Book.  
 The recipe book categories can be edited using the `recipe_book.json` file.  
 
-## Open the Book
+## Open & View the Book
+To open and view the recipe book, you need the permission:
+`customcrafting.inv.recipe_book.*`
+
 ### CustomItem
 CustomCrafting provides a default CustomItem, that opens the plugins' recipe book when interacted with.  
 You can get the item via `/cc give customcrafting:customcrafting/recipe_book`, or via the default recipe:
