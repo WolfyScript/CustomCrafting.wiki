@@ -44,8 +44,7 @@
     * Allow Empty Ingredient
   * [**Result Options**](./Recipe-|-Result)
     * Tags
-    * [**Extensions**](./3.2.1.1-Result-Extensions)
-      * <details><summary>Included Extensions</summary>
+    * <details><summary><b><a href="./3.2.1.1-Result-Extensions">Extensions</a></b></summary>
 
         * [Command](./Result-Extension-|-Command)
         * [Sound](./Result-Extension-|-Sound)
@@ -53,8 +52,7 @@
         * [MythicMobs](./Result-Extension-|-MythicMobs)
       </details>
 
-    * [**Target**](./Result-Target)
-      * <details><summary>Included Adapters</summary>
+    * <details><summary><b><a href="./3.2.1.1-Result-Target">Target</a></b></summary>
 
         * [Damage](./Merge-Adapter-|-Damage)
         * [Display Name](./Merge-Adapter-|-Display-Name)
