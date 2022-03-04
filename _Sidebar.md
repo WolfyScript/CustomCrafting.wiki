@@ -47,7 +47,7 @@
         * [Sound](./Result-Extension-|-Sound)
         * [Advancement](./Result-Extension-|-Advancement)
         * [MythicMobs](./Result-Extension-|-MythicMobs)
-    * [Target](./3.2.1.2-Result-Extensions)
+    * [Target](./Result-Target)
       * Merge Adapters
         * [Damage](./Merge-Adapter-|-Damage)
         * [Display Name](./Merge-Adapter-|-Display-Name)
