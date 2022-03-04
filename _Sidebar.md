@@ -32,8 +32,7 @@
     * [Experience Level](./Condition-|-Experience-Level)
     * [Player Scoreboard](./Condition-|-Player-Scoreboard)
     * [Advancement](./Condition-|-Advancement)
-    * [Advanced Crafting Table](./Condition-|-Advanced-Crafting-Table)
-  </details>
+    * [Advanced Crafting Table](./Condition-|-Advanced-Crafting-Table)</details>
 
 * [**Advanced Settings (JSON)**](./Recipe-|-Advanced-Settings-(JSON))
   * [**Ingredient Options**](./Recipe-|-Ingredient)
