@@ -3,12 +3,12 @@ Each recipe has specific settings for Ingredients & Results.
 ## Result
 Every recipe type will probably have some kind of Result output slot.  
 In the creator that slot might look simple, you can place in an item, or take one out etc.  
-But you can also `Shift + Right-Click` on that slot for most recipes, which will then open another menu called "Result Settings".  
+But you can also `Shift + Right-Click` on that slot for most recipes, which will then open another menu called “Result Settings”.  
 Go to Result Settings.
 
 ## Ingredients
 Every recipe type has at least one ingredient slot.  
-Similar to the the Result slot you can `Shift + Right-Click` on them to open the advanced "Ingredient Settings".  
+Similar to the Result slot, you can `Shift + Right-Click` on them to open the advanced “Ingredient Settings”.  
 Go to Ingredient Settings.  
 
 ## Conditions
@@ -36,16 +36,16 @@ By default, it is shown in the Recipe Book.
 ## Priority
 This feature exists for some edge case scenarios where you have two or more recipes that are similar.  
 Such an edge case for example would be:  
-You have one crafting 9x9 recipe of for example sticks (with no NBT) and the exact meta is disabled.  
-Then you add another 9x9 recipe with sticks, but this time they have Custom Model Data.
+You have one crafting 9×9 recipe of for example sticks (with no NBT) and the exact meta is disabled.  
+Then you add another 9×9 recipe with sticks, but this time they have Custom Model Data.
 
 The problem that might occur is that the first recipe is checked first and therefore overwriting the second one.  
-To fix this issue the first recipe would need to have a lower priority so it is checked after the second one.  
+To fix this issue, the first recipe would need to have a lower priority, so it is checked after the second one.  
 The best would be to set the priority to `LOWEST` so it is always the one checked last.  
 
 ### Priorities
-`LOWEST`: Checked last.  (**Pre 1.6.6.0: Checked first**)  
+`LOWEST`: Checked last.  
 `LOW`   
 `NORMAL`: Default priority.  
 `HIGH`   
-`HIGHEST`: Checked first.  (**Pre 1.6.6.0: Checked last**) 
+`HIGHEST`: Checked first.  
