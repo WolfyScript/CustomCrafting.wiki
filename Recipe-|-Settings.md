@@ -1,4 +1,5 @@
-Each recipe has specific settings for Ingredients & Results.  
+These settings are available for all types of recipes.  
+Some recipes like Stonecutter & Campfire recipes might not access to conditions and such, but most of the settings can be configured for all recipe types. 
 
 ## Result
 Every recipe type will probably have some kind of Result output slot.  
@@ -10,6 +11,14 @@ Go to Result Settings.
 Every recipe type has at least one ingredient slot.  
 Similar to the Result slot, you can `Shift + Right-Click` on them to open the advanced “Ingredient Settings”.  
 Go to Ingredient Settings.  
+
+## Recipe Group  
+Allows you to group your recipes together and prevent a cluttered Recipe Book.  
+Recipes with the same group are grouped together into one **single slot**, which will then cycle through the results, to show that the slot contains more than one recipe.
+
+## Hide Recipe
+It allows you to hide the recipe in the Recipe Book if you want to.  
+By default, it is shown in the Recipe Book.
 
 ## Conditions
 Conditions further limit the usage of recipes.
@@ -23,15 +32,6 @@ Conditions further limit the usage of recipes.
 * [Advanced Crafting Table](./Condition-|-Advanced-Crafting-Table)
 
 > Stonecutter & Campfire recipes don't support conditions!
-
-## Recipe Group
-This is one of the most important features of the Recipe Book.   
-It allows you to group your recipes together and prevent a cluttered Recipe Book.  
-Recipes with the same group are grouped together into one single slot, which will then cycle through the results, to show that the slot contains more than one recipe.
-
-## Hide Recipe
-It allows you to hide the recipe in the Recipe Book if you want to.  
-By default, it is shown in the Recipe Book.
 
 ## Priority
 This feature exists for some edge case scenarios where you have two or more recipes that are similar.  
