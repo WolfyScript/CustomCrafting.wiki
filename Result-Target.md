@@ -43,5 +43,7 @@ Each merge option consists of:
 * [Firework Rocket](./Merge-Adapter-|-Firework-Rocket)
 * [PlaceholderAPI](./Merge-Adapter-|-PlaceholderAPI)
 
+<br/>
+
 # Custom Adapter
 TODO
