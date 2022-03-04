@@ -14,7 +14,8 @@
   * [Anvil](./Anvil-Recipes)
   * [Brewing](./Brewing-Recipes)
   * [Cauldron](./Cauldron-Recipes)
-
+  * [Grindstone](./Grindstone-Recipes)
+  * [Stonecutter](./Stonecutter-Recipes)
 * [**Settings**](./Recipe-|-Settings)
   * **Save & Register location**
   * **Result**
