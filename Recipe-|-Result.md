@@ -62,7 +62,6 @@ See [List of Item Tags](https://minecraft.fandom.com/wiki/Tag#Items)! **You can 
 
 ## Extensions 
 They allow you to further enhance the result with actions that are run when the recipe is completed.  
-Due to their complexity, they need to be configured in the config.  
 ```json5
 {
     "extensions" : [
@@ -74,7 +73,7 @@ Due to their complexity, they need to be configured in the config.
     ]
 }
 ```
-[**More info about Result Extentions**](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Result-Extensions). 
+[**More info about Result Extensions**](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Result-Extensions). 
 
 ## Target
 These settings allow you to manipulate the result depending on the ingredient/s. You can target specific Ingredients and merge their NBT together into the resulting item.
