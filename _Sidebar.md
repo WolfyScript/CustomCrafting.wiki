@@ -32,7 +32,7 @@
   * **Hide Recipe**
   * **Priority**
 * <details>
-  <summary><b><a href="./Advanced-Recipe-Options">Advanced Settings (JSON)</a></b></summary> 
+  <summary><b><a href="./Recipe-|-Advanced-Settings-(JSON)">Advanced Settings (JSON)</a></b></summary> 
 
   * [Ingredient Options](./Recipe-|-Ingredient)
     * Tags
