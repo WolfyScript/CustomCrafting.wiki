@@ -4,7 +4,15 @@
 * Terminology
 ### | [FaQ](./2.-FAQ)
 ### | [Recipes](./3.-Recipes)
-* **Save & Register location**  
+* **Save & Register location**
+* **Types**
+  * [Crafting](./3.1.1-Crafting-Recipes)
+  * [Elite Crafting](./3.1.2-Elite-Crafting-Recipes)
+  * [Cooking/Smelting](./3.1.3-Cooking-Recipes)
+  * [Smithing](./3.1.4-Smithing-Recipes)
+  * [Anvil](./3.1.5-Anvil-Recipes)
+  * [Brewing](./3.1.6-Brewing-Recipes)
+  * [Cauldron](./3.1.7-Cauldron-Recipes)  
 * <details>
   <summary><b><a href="./Recipe-|-Settings">Settings</a></b></summary> 
   
@@ -22,18 +30,6 @@
   * Recipe Group
   * Hide Recipe
   * Priority
-  </details>
-
-* <details>
-  <summary><b><a href="./3.1-Recipe-Types">Types</a></b></summary>
-
-  * [Crafting](./3.1.1-Crafting-Recipes)
-  * [Elite Crafting](./3.1.2-Elite-Crafting-Recipes)
-  * [Cooking/Smelting](./3.1.3-Cooking-Recipes)
-  * [Smithing](./3.1.4-Smithing-Recipes)
-  * [Anvil](./3.1.5-Anvil-Recipes)
-  * [Brewing](./3.1.6-Brewing-Recipes)
-  * [Cauldron](./3.1.7-Cauldron-Recipes)
   </details>
 * <details>
   <summary><b><a href="./Advanced-Recipe-Options">Advanced Settings (JSON)</a></b></summary> 
