@@ -6,13 +6,13 @@
 ### | [Recipes](./3.-Recipes)
 * **Save & Register location**
 * **Types**
-  * [Crafting](./3.1.1-Crafting-Recipes)
-  * [Elite Crafting](./3.1.2-Elite-Crafting-Recipes)
-  * [Cooking/Smelting](./3.1.3-Cooking-Recipes)
-  * [Smithing](./3.1.4-Smithing-Recipes)
-  * [Anvil](./3.1.5-Anvil-Recipes)
-  * [Brewing](./3.1.6-Brewing-Recipes)
-  * [Cauldron](./3.1.7-Cauldron-Recipes)
+  * [Crafting](./Crafting-Recipes)
+  * [Elite Crafting](./Elite-Crafting-Recipes)
+  * [Cooking/Smelting](./Cooking-Recipes)
+  * [Smithing](./Smithing-Recipes)
+  * [Anvil](./Anvil-Recipes)
+  * [Brewing](./Brewing-Recipes)
+  * [Cauldron](./Cauldron-Recipes)
 
 * [**Settings**](./Recipe-|-Settings)
   * Result
