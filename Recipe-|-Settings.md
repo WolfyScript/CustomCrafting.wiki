@@ -33,6 +33,18 @@ Conditions further limit the usage of recipes.
 
 > Stonecutter & Campfire recipes don't support conditions!
 
+### GUI
+You can find the “Conditions” button in the top middle of most recipe creators.  
+<img alt="Conditions button" width=300 src="https://user-images.githubusercontent.com/41468455/156800341-9580b680-9b87-4033-850c-449a6047fcba.png"/>  
+
+In this menu, you see all the conditions that are currently applied to the recipe. You can add new ones by clicking on the plus button on the top right.  
+Once you have conditions applied you can click on them on the top and configure them.  
+<img alt="Conditions overview & Settings" width=300 src="https://user-images.githubusercontent.com/41468455/156800362-c4635483-5bd9-442d-be1c-fc2f7395d0e1.png"/>
+
+Via the “Add Conditions” menu (Yes, the image says “Add Categories” :D) you can select the conditions you would like to add to your recipe. 
+<img alt="Conditions add menu" width=300 src="https://user-images.githubusercontent.com/41468455/156800370-26e6d4a2-e41b-48bd-9d30-20ae44c3e131.png"/>
+
+
 ## Priority
 This feature exists for some edge case scenarios where you have two or more recipes that are similar.  
 Such an edge case for example would be:  
