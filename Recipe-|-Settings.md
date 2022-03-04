@@ -13,17 +13,16 @@ Go to Ingredient Settings.
 
 ## Conditions
 Conditions further limit the usage of recipes.
+* [World](./Condition-|-World)
+* [Biome](./Condition-|-Biome)
+* [Permission](./Condition-|-Permission)
+* [Weather](./Condition-|-Weather)
+* [Experience Level](./Condition-|-Experience-Level)
+* [Player Scoreboard](./Condition-|-Player-Scoreboard)
+* [Advancement](./Condition-|-Advancement)
+* [Advanced Crafting Table](./Condition-|-Advanced-Crafting-Table)
 
-Depending on the type of recipe there are the following conditions:
-- World
-- Weather
-- Biome
-
-Conditions only available for recipes that are executed by players:
-- Permission
-- Experience
-
-> Stonecutter recipes are the only ones that don't support conditions!
+> Stonecutter & Campfire recipes don't support conditions!
 
 ## Recipe Group
 This is one of the most important features of the Recipe Book.   
