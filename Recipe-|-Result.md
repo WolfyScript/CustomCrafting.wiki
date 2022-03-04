@@ -24,21 +24,41 @@ The Tags Button will open the Tag settings to configure the tags and choose from
     "target" : { /* Target specific recipe slots and manipulate the result */ }
 }
 ```
-For tags, you need to use the format `minecraft:<tag_name>`. See [here](https://minecraft.fandom.com/wiki/Tag#Items) for a list of tag names! You can only use item tags!
 
-## Weighted Results
+## Items & Weighted Results
+By default, each item has a weight of `1`, which results in a total weight sum equal to the amount of items.
+You can modify the weight of each item entry. Of course, that changes the sum of the weights too.
 ```json5
 {
     "items" : [
         {
-            "weight" : 1.4, //A double value for the weight
-            //Other item settings
+            //Optional weight value (double)
+            "weight" : 1.4, 
+            /*
+             Other item settings.
+             Like "item" (Spigot Itemstack), "itemsadder", "oraxen", etc.
+            */
             "item" : {} 
         }
     ]
 }
 
 ```
+
+## Tags
+For tags, you need to use the format `minecraft:<tag_name>`.  
+See [List of Item Tags](https://minecraft.fandom.com/wiki/Tag#Items)! **You can only use item tags!**  
+```json5
+{
+    "tags" : [ 
+        "minecraft:logs", //Any kind of log
+        "minecraft:leaves", //Any kind of leaf
+        //...more tags
+    ]
+}
+```
+
+
 
 ## Extensions 
 They allow you to further enhance the result with actions that are run when the recipe is completed.  
