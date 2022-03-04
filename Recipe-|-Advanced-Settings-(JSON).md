@@ -7,4 +7,5 @@ Knowledge about the JSON format and a good editor with syntax highlighting is re
 
 #### MySQL
 In case you are using the MySQL storage, you can find the JSON data in the specified table in the last column.  
+It is recommended, that you do the editing of the JSON files locally using a good editor. 
 
