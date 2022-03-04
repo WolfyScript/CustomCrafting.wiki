@@ -1,4 +1,6 @@
 ### | [Home](./Home)
+* Editions
+* Installation
 ### | [Read First](./1.-Read-First)
 * Performance
 * Terminology
