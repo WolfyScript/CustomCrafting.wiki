@@ -12,10 +12,9 @@
   * [Smithing](./3.1.4-Smithing-Recipes)
   * [Anvil](./3.1.5-Anvil-Recipes)
   * [Brewing](./3.1.6-Brewing-Recipes)
-  * [Cauldron](./3.1.7-Cauldron-Recipes)  
-* <details>
-  <summary><b><a href="./Recipe-|-Settings">Settings</a></b></summary> 
-  
+  * [Cauldron](./3.1.7-Cauldron-Recipes)
+
+* [**Settings**](./Recipe-|-Settings)
   * Result
   * Ingredients
   * Conditions
@@ -30,7 +29,6 @@
   * Recipe Group
   * Hide Recipe
   * Priority
-  </details>
 * <details>
   <summary><b><a href="./Advanced-Recipe-Options">Advanced Settings (JSON)</a></b></summary> 
 
