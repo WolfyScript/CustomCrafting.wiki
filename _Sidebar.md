@@ -5,7 +5,7 @@
 * Performance
 * Terminology
 ## | [FaQ](./2.-FAQ)
-# | Recipes
+## | Recipes
 ### Types
 * [Crafting](./Crafting-Recipes)
 * [Elite Crafting](./Elite-Crafting-Recipes)
@@ -17,54 +17,52 @@
 * [Grindstone](./Grindstone-Recipes)
 * [Stonecutter](./Stonecutter-Recipes)
 
-### [**Settings**](./Recipe-|-Settings)
-  * **Save & Register location**
-  * **Result**
-  * **Ingredients**
-  * **Recipe Group**
-  * **Hide Recipe**
-  * <details>
-    <summary><b>Conditions</b></summary>
-    <ul>
-      <li><a href="./Condition-|-World">World</a></li>
-      <li><a href="./Condition-|-Biome">Biome</a></li>
-      <li><a href="./Condition-|-Permission">Permission</a></li>
-      <li><a href="./Condition-|-Weather">Weather</a></li>
-      <li><a href="./Condition-|-Experience-Level">Experience Level</a></li>
-      <li><a href="./Condition-|-Player-Scoreboard">Player Scoreboard</a></li>
-      <li><a href="./Condition-|-Advancement">Advancement</a></li>
-      <li><a href="./Condition-|-Advanced-Crafting-Table">Advanced Crafting Table</a></li>
-    </ul></details>  
+### [Settings](./Recipe-|-Settings)
+* **Save & Register location**
+* **Result**
+* **Ingredients**
+* **Recipe Group**
+* **Hide Recipe**
+* <details>
+  <summary><b>Conditions</b></summary>
+  <ul>
+    <li><a href="./Condition-|-World">World</a></li>
+    <li><a href="./Condition-|-Biome">Biome</a></li>
+    <li><a href="./Condition-|-Permission">Permission</a></li>
+    <li><a href="./Condition-|-Weather">Weather</a></li>
+    <li><a href="./Condition-|-Experience-Level">Experience Level</a></li>
+    <li><a href="./Condition-|-Player-Scoreboard">Player Scoreboard</a></li>
+    <li><a href="./Condition-|-Advancement">Advancement</a></li>
+    <li><a href="./Condition-|-Advanced-Crafting-Table">Advanced Crafting Table</a></li>
+  </ul></details>  
 
-  * **Priority**
+* **Priority**
 
-* [**Advanced Settings (JSON)**](./Recipe-|-Advanced-Settings-(JSON))
-  * [**Ingredient Options**](./Recipe-|-Ingredient)
-    * Tags
-    * Replace with Remains
-    * Allow Empty Ingredient
-  * [**Result Options**](./Recipe-|-Result)
-    * Tags
+### [**Advanced Settings (JSON)**](./Recipe-|-Advanced-Settings-(JSON))
+* [**Ingredient Options**](./Recipe-|-Ingredient)
+  * Tags
+  * Replace with Remains
+  * Allow Empty Ingredient
+* [**Result Options**](./Recipe-|-Result)
+  * Tags
+  * <details><summary><b><a href="./Result-Extensions">Extensions</a></b></summary>
 
-    * <details><summary><b><a href="./Result-Extensions">Extensions</a></b></summary>
+      * [Command](./Result-Extension-|-Command)
+      * [Sound](./Result-Extension-|-Sound)
+      * [Advancement](./Result-Extension-|-Advancement)
+      * [MythicMobs](./Result-Extension-|-MythicMobs)
+    </details>
 
-        * [Command](./Result-Extension-|-Command)
-        * [Sound](./Result-Extension-|-Sound)
-        * [Advancement](./Result-Extension-|-Advancement)
-        * [MythicMobs](./Result-Extension-|-MythicMobs)
-      </details>
+  * <details><summary><b><a href="./Result-Target">Target</a></b></summary>
 
-    * <details><summary><b><a href="./Result-Target">Target</a></b></summary>
+      * [Damage](./Merge-Adapter-|-Damage)
+      * [Display Name](./Merge-Adapter-|-Display-Name)
+      * [Enchantments](./Merge-Adapter-|-Enchantments)
+      * [Echanted Book](./Merge-Adapter-|-Enchanted-Book)
+      * [Firework Rocket](./Merge-Adapter-|-Firework-Rocket)
+      * [PlaceholderAPI](./Merge-Adapter-|-PlaceholderAPI)
+    </details>
 
-        * [Damage](./Merge-Adapter-|-Damage)
-        * [Display Name](./Merge-Adapter-|-Display-Name)
-        * [Enchantments](./Merge-Adapter-|-Enchantments)
-        * [Echanted Book](./Merge-Adapter-|-Enchanted-Book)
-        * [Firework Rocket](./Merge-Adapter-|-Firework-Rocket)
-        * [PlaceholderAPI](./Merge-Adapter-|-PlaceholderAPI)
-      </details>
-
-------
 ## | [Special Workstations](./4.-Special-Workstation)
 * Advanced Crafting Table
 * Elite Crafting Table
