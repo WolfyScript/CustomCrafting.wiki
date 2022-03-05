@@ -27,3 +27,38 @@ There is also a further option to change the Repair Cost depending on the Repair
 `MULTIPLY`: Multiplies the left ingredient Repair Cost with your recipe one. (`recipe repair cost` * `left ingredient repair cost`)  
 
 Additionally, you can apply the Repair Cost to the resulting item. (Vanilla always does that to increase the repair cost the more you repair an item. But it does change the NBT data, so make sure to only use it with saved CustomItems, Oraxen, or ItemsAdder items!)
+
+<br>
+
+# JSON
+```json5
+{
+  "@type" : "customcrafting:anvil",
+  "group" : "",
+  "hidden" : false,
+  "vanillaBook" : false,
+  "priority" : "NORMAL",
+  "checkNBT" : false,
+  "conditions" : {
+    "values" : [ /* Conditions */ ]
+  },
+  "blockRepair" : false,
+  "blockRename" : false,
+  "blockEnchant" : false,
+  "repairTask" : {
+    /*
+     * Type of the repair task:
+     * - customcrafting:default
+     * - customcrafting:durability
+     * - customcrafting:result
+     */
+    "key" : "customcrafting:durability",
+    "durability" : 24
+  },
+  "repairCost" : 1,
+  "applyRepairCost" : true,
+  "repairCostMode" : "NONE",
+  "base" : { /* Result settings */ },
+  "addition" : { /* Ingredient settings */ }
+}
+```
