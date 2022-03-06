@@ -13,11 +13,13 @@ The way you would like to support my projects depends on your choice. Either via
 Here is a small table to compare the versions:
 |           | Free | Premium <br>(Spigot) | Premium <br>(Patreon) | Build-It-Yourself |
 | :-------: | :----: | :-----: | :-----: | :-----: |
-| Update Schedule | 1 or less / Month | 1 or more / Week | 1 or more / Week | As many builds as you need |
-| Support Priority<br>(higher = better) | 0 | 1 | 2 | 0<br>(No support with build issues, etc.) |
-| Requirements | WolfyUtilities | WolfyUtilities | WolfyUtilities | WolfyUtilities +<br>Knowledge in Java, Git, and Maven +<br>Other Premium plugins for building! |
+| Updates   | About 1 update<br>each month* | Frequent Updates<br>(About 1 / week)* | Frequent Updates<br>(About 1 / week)* | As many builds as you need |
+| Support Priority<br>(higher = better) | 0 | 1 | 2 | 0 |
+| Requirements | WolfyUtilities | WolfyUtilities | WolfyUtilities | WolfyUtilities +<br>Git and Maven |
 | Cost | Free | One-time donation | Monthly pledge | Free |
 || [CurseForge](https://www.curseforge.com/minecraft/bukkit-plugins/customcrafting-advanced-custom-recipes) | [SpigotMC](https://www.spigotmc.org/resources/95513/) | [Patreon](https://www.patreon.com/wolfyscript) | |
+
+\* **My targeted update schedule! Please note that this might vary because of me being busy with University, etc.**
 
 ## Installation
 The most important step is correctly installing the plugin and all its dependencies!  
