@@ -69,4 +69,4 @@
 ## | [Recipe Book](./Recipe-Book)
 * Custom Recipe Book
 * Vanilla Recipe Book
-## | [CustomItems](./5.-CustomItems)
+## | [CustomItems](./CustomItems)
