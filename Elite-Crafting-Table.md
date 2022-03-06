@@ -9,7 +9,7 @@ The EliteWorkbench must be created via the ItemCreator.
 
 #### 1. Pick a block from your inventory (Any block item works)  
 
-#### 2. Open `Item Creator` and configure the item. [See here](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/CustomItems#configure).
+#### 2. Open `Item Creator` and configure the item. [See here](./CustomItems#configure).
 
 #### 2. Go to the 2nd page, and click on the "Elite Workbench" item:   
 > ![The Button](https://github.com/WolfyScript/CustomCrafting-Wiki/blob/master/wiki/workstations/elite_crafting_table/01.png)
