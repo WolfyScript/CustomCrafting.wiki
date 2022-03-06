@@ -63,7 +63,7 @@
       * [PlaceholderAPI](./Merge-Adapter-|-PlaceholderAPI)
     </details>
 
-## | [Special Workstations](./4.-Special-Workstation)
+## | Special Workstations
 #### [Advanced Crafting Table](./Advanced-Crafting-Table)
 #### [Elite Crafting Table](./Elite-Crafting-Table)
 ## | [Recipe Book](./Recipe-Book)
