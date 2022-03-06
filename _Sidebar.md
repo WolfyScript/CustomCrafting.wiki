@@ -64,8 +64,8 @@
     </details>
 
 ## | [Special Workstations](./4.-Special-Workstation)
-### [Advanced Crafting Table](.Advanced-Crafting-Table)
-### [Elite Crafting Table](./Elite-Crafting-Table)
+#### [Advanced Crafting Table](.Advanced-Crafting-Table)
+#### [Elite Crafting Table](./Elite-Crafting-Table)
 ## | [Recipe Book](./Recipe-Book)
 * Custom Recipe Book
 * Vanilla Recipe Book
