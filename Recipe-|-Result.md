@@ -99,4 +99,4 @@ These settings allow you to manipulate the result depending on the ingredient/s.
     }
 }
 ```
-[**More info about Result Targets**](https://github.com/WolfyScript/CustomCrafting-Wiki/wiki/Result-Target)
+[**More info about Result Targets**](./Result-Target)
