@@ -5,6 +5,10 @@
 * Performance
 * Terminology
 ## | [FaQ](./2.-FAQ)
+## | [Updating](./Updating-from-old-Versions)
+* From 1.6.5.x
+* From 1.6.4.0
+* From 1.6.3.0 or older
 ## | Recipes
 ### Types
 * [Crafting](./Crafting-Recipes)
