@@ -9,6 +9,8 @@ If there are multiple enchants of the same type, it will just add the one with t
 `ignoreConflicts` – Ignores conflicting when applying enchants to the result.  
 `ignoreItemLimit` – Ignores the check if the enchantment can be applied to the item type.  
 `increaseLevels` – In case `slots` targets two or more slots, then it will increase the level of enchants, of which there are two occurrences of the same level.  
+`addEnchants` – Adds the specified enchants to the result, if they don't already exist.  
+`upgradeEnchants` – Upgrades the specified enchants of the result if they exist, by the specified level.
 
 ```json5
 {
@@ -17,6 +19,16 @@ If there are multiple enchants of the same type, it will just add the one with t
     "blackListedEnchants": [],
     "ignoreConflicts": true,
     "ignoreItemLimit": true,
-    "increaseLevels": false
+    "increaseLevels": false,
+    //Adds Unbreaking 3 and Sharpness 1 to the item if it doesn't exist
+    "addEnchants": {
+      "minecraft:unbreaking": 3,
+      "minecraft:sharpness": 1
+    },
+    //Upgrades Looting by 1 level and Unbreaking by 2 levels
+    "upgradeEnchants": {
+      "minecraft:looting": 1,
+      "minecraft:unbreaking": 2
+    }
 }
 ```
