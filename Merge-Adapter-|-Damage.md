@@ -11,6 +11,6 @@ The behaviour is similar to the vanilla item repair inside the crafting table.
 {
     "key": "customcrafting:damage",
     "repairBonus": true,
-    "additionalDamage": false
+    "additionalDamage": 0
 }
 ```
