@@ -38,5 +38,5 @@ For other versions, see table below:
 To install it, put the jar files of CustomCrafting and WolfyUtilities into your `plugins` folder and start your server. 
 
 ### Minecraft <1.14 notice
-It is recommended to always keep up with the latest Spigot builds and Minecraft updates. CustomCrafting will always try to support the 3 most recent Minecraft versions. That means currently are 1.16, 1.17 and 1.18 actively supported.  
+It is recommended to always keep up with the latest Spigot builds and Minecraft updates. CustomCrafting will always try to support the 3 most recent Minecraft versions. That means currently are 1.16, 1.17, 1.18 and 1.19 actively supported.  
 The latest version will get most of the features, while older supported versions might have limited features.
