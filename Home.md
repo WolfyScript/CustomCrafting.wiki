@@ -29,8 +29,8 @@ Since version 1.7.x, CC requires at least Java 16 to run.
 For other versions, see table below:
 |Minecraft version| Java Version | CustomCrafting | WolfyUtilities |
 | :-------------: | :----------: | :------------: | :------------: |
-| 1.19.x          | Java 16      | Latest         | Latest         |
-| 1.18.x          | Java 16      | Latest         | Latest         |
+| 1.19.x          | Java 17      | Latest         | Latest         |
+| 1.18.x          | Java 17      | Latest         | Latest         |
 | 1.17.x          | Java 16      | Latest         | Latest         |
 | 1.16.x<br>      | Java 16<br>-------------------<br>Java8 | Latest<br>-------------------<br>[1.6.6.0.1](https://www.spigotmc.org/resources/55883/download?version=403951) | Latest<br>-------------------<br>[1.6.4.2](https://www.spigotmc.org/resources/64124/download?version=400169) |
 | 1.15.x          | Java 8       | [1.6.6.0.1](https://www.spigotmc.org/resources/55883/download?version=403951) | [1.6.4.2](https://www.spigotmc.org/resources/64124/download?version=400169) |
