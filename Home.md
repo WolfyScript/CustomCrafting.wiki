@@ -13,7 +13,7 @@ The way you would like to support my projects depends on your choice. Either via
 Here is a small table to compare the versions:
 |           | Free | Premium <br>(Spigot) | Premium <br>(Patreon) | Build-It-Yourself |
 | :-------: | :----: | :-----: | :-----: | :-----: |
-| Updates   | About 1 update<br>each month* | Frequent Updates<br>(About 1 / week)* | Frequent Updates<br>(About 1 / week)* | As many builds as you need |
+| Updates   | ca. <br>every 1-3 months* | ca. <br>every 1-3 weeks* | ca. <br>every 1-3 weeks* | As many builds as you need |
 | Support Priority<br>(higher = better) | 0 | 1 | 2 | 0 |
 | Requirements | WolfyUtilities | WolfyUtilities | WolfyUtilities | WolfyUtilities +<br>Git and Maven |
 | Cost | Free | One-time donation | Monthly pledge | Free |
