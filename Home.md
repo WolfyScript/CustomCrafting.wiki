@@ -16,8 +16,8 @@ Here is a small table to compare the versions:
 | Updates   | ca. <br>every 1-3 months* | ca. <br>every 1-3 weeks* | ca. <br>every 1-3 weeks* | As many builds as you need |
 | Support Priority<br>(higher = better) | 0 | 1 | 2 | 0 |
 | Requirements | WolfyUtilities | WolfyUtilities | WolfyUtilities | WolfyUtilities +<br>Git and Maven |
-| Cost | Free | One-time donation | Monthly pledge | Free |
-|| [CurseForge](https://www.curseforge.com/minecraft/bukkit-plugins/customcrafting-advanced-custom-recipes) | [SpigotMC](https://www.spigotmc.org/resources/95513/) | [Patreon](https://www.patreon.com/wolfyscript) | |
+| Cost      | Free | One-time donation | Monthly pledge | Free |
+|           | [CurseForge](https://www.curseforge.com/minecraft/bukkit-plugins/customcrafting-advanced-custom-recipes) | [SpigotMC](https://www.spigotmc.org/resources/95513/) | [Patreon](https://www.patreon.com/wolfyscript) | |
 
 \* **My targeted update schedule! Please note that this might vary because of me being busy with University, etc.**
 
@@ -32,7 +32,8 @@ For other versions, see table below:
 | 1.19.x          | Java 17      | Latest         | Latest         |
 | 1.18.x          | Java 17      | Latest         | Latest         |
 | 1.17.x          | Java 16      | Latest         | Latest         |
-| 1.16.x<br>      | Java 16<br>-------------------<br>Java8 | Latest<br>-------------------<br>[1.6.6.0.1](https://www.spigotmc.org/resources/55883/download?version=403951) | Latest<br>-------------------<br>[1.6.4.2](https://www.spigotmc.org/resources/64124/download?version=400169) |
+| 1.16.           | Java 16      | Latest         | Latest         |
+|                 | Java 8       | [1.6.6.0.1](https://www.spigotmc.org/resources/55883/download?version=403951)     | [1.6.4.2](https://www.spigotmc.org/resources/64124/download?version=400169)        |
 | 1.15.x          | Java 8       | [1.6.6.0.1](https://www.spigotmc.org/resources/55883/download?version=403951) | [1.6.4.2](https://www.spigotmc.org/resources/64124/download?version=400169) |
 
 To install it, put the jar files of CustomCrafting and WolfyUtilities into your `plugins` folder and start your server. 
