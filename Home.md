@@ -19,7 +19,7 @@ Here is a small table to compare the versions:
 | Cost      | Free | One-time donation | Monthly pledge | Free |
 |           | [CurseForge](https://www.curseforge.com/minecraft/bukkit-plugins/customcrafting-advanced-custom-recipes) | [SpigotMC](https://www.spigotmc.org/resources/95513/) | [Patreon](https://www.patreon.com/wolfyscript) | |
 
-\* **My targeted update schedule! Please note that this might vary because of me being busy with University, etc.**
+\* **My targeted update schedule! Please note that this might vary because of me being busy with University.**
 
 ## Installation
 The most important step is correctly installing the plugin and all its dependencies!  
