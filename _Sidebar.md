@@ -7,7 +7,7 @@
 ## | [FaQ](./2.-FAQ)
 ## | Recipes
 ### Types
-* [Crafting](./Crafting-Recipes)
+* [Crafting](/Crafting-Recipes)
 * [Elite Crafting](./Elite-Crafting-Recipes)
 * [Cooking/Smelting](./Cooking-Recipes)
 * [Smithing](./Smithing-Recipes)
