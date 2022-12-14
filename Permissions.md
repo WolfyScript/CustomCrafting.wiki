@@ -1,4 +1,12 @@
-## Global
+#### Defaults
+> Each permission has a default value, specifying the default access.  
+> If no default is specified it is `op`!
+
+`op` - Players that have operator rights.  
+`true` - All Players have access.  
+`false` - No one (not even ops) has access.
+
+## Root Permission
 `customcrafting.*` (default: `op`)   
 Gives permission for everything.  
 
