@@ -6,7 +6,7 @@
 * Performance
 * Terminology
 ### [Permissions](https://github.com/WolfyScript/CustomCrafting/wiki/Permissions)
-## | [FaQ](https://github.com/WolfyScript/CustomCrafting/wiki/2.-FAQ)
+### [FaQ](https://github.com/WolfyScript/CustomCrafting/wiki/2.-FAQ)
 ## | Recipes
 ### Types
 * [Crafting](https://github.com/WolfyScript/CustomCrafting/wiki/Crafting-Recipes)
