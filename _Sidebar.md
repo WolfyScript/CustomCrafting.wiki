@@ -1,9 +1,11 @@
 ## | [Home](https://github.com/WolfyScript/CustomCrafting/wiki/Home)
 * Editions
 * Installation
-## | [Read First](https://github.com/WolfyScript/CustomCrafting/wiki/1.-Read-First)
+## | General
+### [Read First](https://github.com/WolfyScript/CustomCrafting/wiki/1.-Read-First)
 * Performance
 * Terminology
+### [Permissions](https://github.com/WolfyScript/CustomCrafting/wiki/Permissions)
 ## | [FaQ](https://github.com/WolfyScript/CustomCrafting/wiki/2.-FAQ)
 ## | Recipes
 ### Types
