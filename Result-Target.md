@@ -38,6 +38,7 @@ Each merge option consists of:
 # Included Adapters
 * [Damage](./Merge-Adapter-|-Damage)
 * [Display Name](./Merge-Adapter-|-Display-Name)
+* [Display Lore](./Merge-Adapter-|-Display-Lore) (v4.16.4+)
 * [Enchantments](./Merge-Adapter-|-Enchantments)
 * [Echanted Book](./Merge-Adapter-|-Enchanted-Book)
 * [Firework Rocket](./Merge-Adapter-|-Firework-Rocket)
