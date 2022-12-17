@@ -22,7 +22,7 @@
 `addExtraFirst` - When enabled, adds the extra lines before merging the target lines; otherwise afterwards.  
 (default: `false`)
 
-### Examples:
+### Examples
 
 #### Take a specific lore from an item and add it to the result:
 ```json5
