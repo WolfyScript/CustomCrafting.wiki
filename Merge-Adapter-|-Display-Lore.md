@@ -24,7 +24,7 @@
 
 ### Examples:
 
-#### Take the enchantment lore from an item and add it to the result:
+#### Take a specific lore from an item and add it to the result:
 ```json5
 {
   key: "customcrafting:display_lore",
@@ -58,6 +58,22 @@
   key: "customcrafting:display_lore",
   lines: [
     { } // Condition is true by default, and matches each line
+  ]
+}
+```
+
+#### Take the first and last target line and add it to the beginning
+```json5
+{
+  key: "customcrafting:display_lore",
+  insertAtIndex: 0,
+  lines: [
+    {
+      index: 0
+    },
+    {
+      index: -1
+    }
   ]
 }
 ```
