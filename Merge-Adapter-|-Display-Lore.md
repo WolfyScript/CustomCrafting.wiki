@@ -1,4 +1,5 @@
-**Key:** `customcrafting:display_lore`
+**Key:** `customcrafting:display_lore`  
+**Version:** v4.16.4+ 
 
 ### **Properties**  
 `replaceLore` - Replaces the lore of the result item when enabled; otherwise appends it to the lore.  
