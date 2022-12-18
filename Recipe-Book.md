@@ -32,6 +32,54 @@ You can view a single recipe using the command `/recipes lookup customcrafting:<
 
 <br>
 
+## JSON / HOCON
+### Alignment (v4.16.4+)
+#### Categories
+These options allow you to customize the main menu of the Recipe Book that displays the categories.  
+##### Properties
+`align` - The predefined way of aligning the categories.  
+`maxPerRow` - The maximum amount of categories per inventory row.  
+`minRows` - The minimum amount of rows used to display the categories. (Max: 5)  
+`customSlots` - Mapping of category IDs to custom slots. (e.g. `{ default: 3, customcrafting: 5 }`)  
+<br>
+
+### Categories
+Categories are displayed in the main menu of the Recipe Book and are the first thing a player sees.  
+They are used to group recipes and folders by topics or other things relevant to the gameplay.  
+
+The `options` list contains all the configured categories.  
+The `sort` list allows you to specify the order of the categories.
+  
+#### Category Properties
+`id` - Each category requires a **unique** ID.  
+`icon` - The material of the icon.  
+`name` - The display name of the category.  
+`description` - The lore of the category item.
+`groups` - The recipe groups to include.  
+`folders` - The folders to include.
+`recipes` - The recipes to include.  
+`auto` - Automatically includes **all** the available recipes.  
+<br>
+
+### Filters
+Filters are displayed in each category and allow filtering of recipes and folders by group, folder, recipe, and material.  
+So for example a food filter, that only displays food items.  
+
+The `options` list contains all the configured filters.  
+The `sort` list allows you to specify the order of the filters.
+
+#### Filter Properties
+`id` - Each filter requires a **unique** ID.  
+`icon` - The material of the icon.  
+`name` - The display name of the filter.  
+`description` - The lore of the filter item.
+`groups` - The recipe groups to include.  
+`folders` - The folders to include.
+`recipes` - The recipes to include.  
+`materials` - The type of items to include.  
+`creativeModeTabs` - The type of items to include based on the creative mode tabs. (**Broken in MC 1.19.3+** *Yet to implement a workaround!*)
+
+
 # Vanilla Recipe Book 
 Custom Recipes will not show up in the vanilla recipe book due to limitations.  
 2.16+ allows you to enable recipes to be shown inside the vanilla recipe book, but still with the limitations.  
