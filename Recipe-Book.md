@@ -37,10 +37,47 @@ You can view a single recipe using the command `/recipes lookup customcrafting:<
 #### Categories
 These options allow you to customize the main menu of the Recipe Book that displays the categories.  
 ##### Properties
-`align` - The predefined way of aligning the categories.  
-`maxPerRow` - The maximum amount of categories per inventory row.  
-`minRows` - The minimum amount of rows used to display the categories. (Max: 5)  
-`customSlots` - Mapping of category IDs to custom slots. (e.g. `{ default: 3, customcrafting: 5 }`)  
+`align` (default: `LEFT`) - The predefined way of aligning the categories.  
+`maxPerRow` (default: `9`) - The maximum amount of categories per inventory row.  
+`minRows` (default: `2`) - The minimum amount of rows used to display the categories. (Max: 5)  
+`customSlots` (default: `{}`) - Mapping of category IDs to custom slots. (e.g. `{ default: 3, customcrafting: 5 }`)  
+
+#### Align Options
+##### CENTER_CLUSTER
+Aligns the items in the center of the inventory,  
+keeping them together in the center as much as possible.  
+If the amount of categories is a power of two, then there may be an empty slot in the middle.
+
+##### CENTER_SPREAD
+Aligns the items in the center of the inventory,  
+keeping an equal amount of spacing between items  
+while keeping them as much in the center as possible.
+
+##### SPACE_BETWEEN
+Keeps the same space between the categories as far as possible.  
+When equal spacing cannot be achieved between each item, then  
+it makes smaller clusters and spaces those equally instead.
+
+##### LEFT
+Aligns the items to the left of the inventory.
+
+##### RIGHT
+Aligns the items to right of the inventory.
+
+##### LEFT_RIGHT_CENTER
+Aligns the items using the specified priority.
+It first tries to put the items on the left and right of the inventory.
+When there is a remaining item it is put into the middle.
+
+##### LEFT_RIGHT_LEFT
+Aligns the items using the specified priority.
+It first tries to put the items on the left and right of the inventory.
+When there is a remaining item it is moved to the left.
+
+##### LEFT_RIGHT_RIGHT
+Aligns the items using the specified priority.  
+It first tries to put the items on the left and right of the inventory.  
+When there is a remaining item it is moved to the right.  
 <br>
 
 ### Categories
