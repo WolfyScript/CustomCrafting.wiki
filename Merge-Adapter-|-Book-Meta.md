@@ -1,8 +1,8 @@
 **Key:** `customcrafting:book`  
 **Version:** v4.16.5+ 
 
-### Properties  
-#### Page Options
+## Properties  
+### Page Options
 * `copyPages` : 
   > Required option to copy pages from the target to the result.  
   > default: `false`  
@@ -31,7 +31,7 @@
   > When enabled, adds the extra lines before copying the pages; otherwise afterwards.  
   > default: `false`
 
-#### Title Options
+### Title Options
 * `copyTitle` :   
   > Required to copy the title of the target to the result.  
   > default: `false`
@@ -45,7 +45,7 @@
   > Suffix to be added to the target title.  
   > default: `""`
 
-#### Author Options
+### Author Options
 * `copyAuthor` : 
   > Required to copy the author of the target to the result.  
   > default: `false`
@@ -59,7 +59,7 @@
   > Suffix to be added to the target author.  
   > default: `""`
 
-#### Generation Options
+### Generation Options
 * `copyGeneration` : 
   > Required to copy the generation type of the target to the result.  
   > default: `false`
@@ -67,25 +67,22 @@
   > Changes the result generation type to the one specified. (**Only when `copyGeneration` is set to `false`!**)  
   > default: `null`
 
-### Examples
+## Examples
 
-#### Take a specific page from an item and add it to the result:
+### Take a specific page from an item and add it to the result:
 ```json5
 {
   key: "customcrafting:book",
   copyPages: true,
   pages: [
     {
-      value: {
-        key: "string/const",
-        value: "<grey>The page contents</grey>"
-      }
+      value: "<grey>The page contents</grey>"
     }
   ]
 }
 ```
 
-#### Get the first page from the target and add it to the result:
+### Get the first page from the target and add it to the result:
 ```json5
 {
   key: "customcrafting:book",
@@ -99,7 +96,7 @@
 }
 ```
 
-#### Add all target pages to the result:
+### Add all target pages to the result:
 ```json5
 {
   key: "customcrafting:book",
@@ -110,7 +107,7 @@
 }
 ```
 
-#### Take the first and last target page and add it to the beginning
+### Take the first and last target page and add it to the beginning
 ```json5
 {
   key: "customcrafting:book",
