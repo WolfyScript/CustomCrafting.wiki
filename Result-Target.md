@@ -41,6 +41,7 @@ Each merge option consists of:
 * [Display Lore](./Merge-Adapter-|-Display-Lore) (v4.16.4+)
 * [Enchantments](./Merge-Adapter-|-Enchantments)
 * [Echanted Book](./Merge-Adapter-|-Enchanted-Book)
+* [Book Meta](./Merge-Adapter-%7C-Book-Meta) (v4.16.5+)
 * [Firework Rocket](./Merge-Adapter-|-Firework-Rocket)
 * [PlaceholderAPI](./Merge-Adapter-|-PlaceholderAPI)
 * [NBT](./Merge-Adapter-|-NBT)
