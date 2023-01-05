@@ -59,8 +59,11 @@
 
       * [Damage](https://github.com/WolfyScript/CustomCrafting/wiki/Merge-Adapter-|-Damage)
       * [Display Name](https://github.com/WolfyScript/CustomCrafting/wiki/Merge-Adapter-|-Display-Name)
+      * [Display Lore](https://github.com/WolfyScript/CustomCrafting/wiki/Merge-Adapter-%7C-Display-Lore) (v4.16.4+)
       * [Enchantments](https://github.com/WolfyScript/CustomCrafting/wiki/Merge-Adapter-|-Enchantments)
       * [Echanted Book](https://github.com/WolfyScript/CustomCrafting/wiki/Merge-Adapter-|-Enchanted-Book)
+      * [Book Meta](https://github.com/WolfyScript/CustomCrafting/wiki/Merge-Adapter-%7C-Book-Meta) (v4.16.5+)
+      * [Banner Patterns](https://github.com/WolfyScript/CustomCrafting/wiki/Merge-Adapter-%7C-Banner) (v4.16.5+)
       * [Firework Rocket](https://github.com/WolfyScript/CustomCrafting/wiki/Merge-Adapter-|-Firework-Rocket)
       * [PlaceholderAPI](https://github.com/WolfyScript/CustomCrafting/wiki/Merge-Adapter-|-PlaceholderAPI)
       * [NBT](https://github.com/WolfyScript/CustomCrafting/wiki/Merge-Adapter-|-NBT)
