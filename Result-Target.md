@@ -42,7 +42,7 @@ Each merge option consists of:
 * [Enchantments](./Merge-Adapter-|-Enchantments)
 * [Echanted Book](./Merge-Adapter-|-Enchanted-Book)
 * [Book Meta](./Merge-Adapter-%7C-Book-Meta) (v4.16.5+)
-* [Banner Patterns](./Merge-Adapter-|-Banner)
+* [Banner Patterns](./Merge-Adapter-|-Banner) (v4.16.5+)
 * [Firework Rocket](./Merge-Adapter-|-Firework-Rocket)
 * [PlaceholderAPI](./Merge-Adapter-|-PlaceholderAPI)
 * [NBT](./Merge-Adapter-|-NBT)
