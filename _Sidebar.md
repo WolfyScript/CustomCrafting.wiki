@@ -7,6 +7,7 @@
 * Terminology
 ### [Permissions](https://github.com/WolfyScript/CustomCrafting/wiki/Permissions)
 ### [FaQ](https://github.com/WolfyScript/CustomCrafting/wiki/2.-FAQ)
+## | [CustomItems](https://github.com/WolfyScript/CustomCrafting/wiki/CustomItems)
 ## | Recipes
 ### Types
 * [Crafting](https://github.com/WolfyScript/CustomCrafting/wiki/Crafting-Recipes)
@@ -79,4 +80,4 @@
 ## | [Recipe Book](https://github.com/WolfyScript/CustomCrafting/wiki/Recipe-Book)
 * Custom Recipe Book
 * Vanilla Recipe Book
-## | [CustomItems](https://github.com/WolfyScript/CustomCrafting/wiki/CustomItems)
+
