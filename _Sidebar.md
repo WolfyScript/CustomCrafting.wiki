@@ -41,7 +41,7 @@
 
 * **Priority**
 
-### [**Advanced Settings (Config-Files)**](https://github.com/WolfyScript/CustomCrafting/wiki/Recipe-%7C-Advanced-Settings-(Config-Files))
+### [**Advanced Settings (Config Files)**](https://github.com/WolfyScript/CustomCrafting/wiki/Recipe-%7C-Advanced-Settings-(Config-Files))
 * [**Ingredient Options**](https://github.com/WolfyScript/CustomCrafting/wiki/Recipe-|-Ingredient)
   * Tags
   * Replace with Remains
