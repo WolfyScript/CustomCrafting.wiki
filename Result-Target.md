@@ -1,10 +1,9 @@
 Result Targets target specified ingredient slots in the recipe and merge specific NBT into the result.  
 
 This makes it possible to handle variable NBT tags in recipes that should have an impact on the result, without creating hundreds (or thousands) of variations of a recipe, or coding your own complex recipe.  
-That can be enchantments that should be applied from a book to the result, item repair, or an item name that should be transferred to the result.   
+These NBT Tags could be enchantments, damage, or an item name that should be transferred to the result.   
 
-If the included merge adapters are not enough, you can also code and register your own.
-
+### Configure
 ```json5
 "result" : {
     "target" : {
@@ -47,7 +46,7 @@ Each merge option consists of:
 * [PlaceholderAPI](./Merge-Adapter-|-PlaceholderAPI)
 * [NBT](./Merge-Adapter-|-NBT)
 
-<br/>
+###### Advanced Users (or Third-party Plugins): You can code and register your own adapter.
 
 # Custom Adapter
 TODO
