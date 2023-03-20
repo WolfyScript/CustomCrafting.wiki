@@ -10,7 +10,9 @@ If there are multiple enchants of the same type, it will just add the one with t
 `ignoreItemLimit` – Ignores the check if the enchantment can be applied to the item type.  
 `increaseLevels` – In case `slots` targets two or more slots, then it will increase the level of enchants, of which there are two occurrences of the same level.  
 `addEnchants` – Adds the specified enchants to the result, if they don't already exist.  
-`upgradeEnchants` – Upgrades the specified enchants of the result if they exist, by the specified level.
+`upgradeEnchants` – Upgrades the specified enchants of the result if they exist, by the specified level.  
+`upgradeLevelLimit` - Level limits that only apply to the enchant upgrades options.  
+`levelLimit` - Level limits that apply to all merged enchantments.
 
 ```json5
 {
