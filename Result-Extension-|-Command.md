@@ -1,5 +1,8 @@
 Allows executing commands when a craft is completed. You can run commands inside the console or let the player run the command.  
-If you have PlaceholderAPI installed you can use placeholders inside the commands too, else you only have the `%player%` placeholder.
+
+You can use player dependent placeholders to for example display the player name, etc.
+* If you have PlaceholderAPI installed, you must use PAPI placeholders inside the commands 
+* If PAPI is not available, you can use the `%player%` placeholder to use the player name.
 ```json
 {
     "key" : "customcrafting:command",
