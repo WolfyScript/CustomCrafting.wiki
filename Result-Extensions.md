@@ -16,21 +16,21 @@ The recipes that do not support extensions are Stonecutter and Campfire recipes.
 ## Settings
 ```hocon
 result {
-    items: [ /*...*/ ],
-    tags: [ /*...*/ ],
-    target { /*...*/ },
-    extensions : [
-        {   
-            //The type of the extension
-            key: "<namespace>:<key>", 
-            //The range of the action (see type specific implementation)
-            outer_radius: [0.0, 0.0, 0.0],
-            inner_radius: [0.0, 0.0, 0.0],
-            //...other type specific settings
-        },
-        //more extensions
-    ],
-    //Other result settings
+  items: [ ],
+  tags: [ ],
+  target { },
+  extensions : [
+    {   
+      //The type of the extension
+      key: "<namespace>:<key>", 
+      outer_radius: [0.0, 0.0, 0.0],
+      inner_radius: [0.0, 0.0, 0.0],
+      executionType: ONCE
+      //...other type specific settings
+    },
+    //more extensions
+  ],
+  //Other result settings
 }
 ```
 Each Extension has its unique NamespacedKey (`key`) that specifies the type.  
@@ -41,7 +41,10 @@ It is possible to have multiple entries of the same type in the `extensions` arr
   > The type of the extension to use.  
   > **required**
 * `outer_radius` : 
-  > Specifies the outer range of the extension, in blocks [x, y, z], where it looks for players.  
+  > Specifies the outer range of the extension, in blocks [x, y, z].  
+  > They are used to specify the area around the location, where the recipe was executed.  
+  > That area can be used to find players, spawn mobs, etc.  
+  > The implementation depends solely on the type of extension.  
   > Usually used for workstations without a specific player interaction, e.g. Furnaces  
   > default: `[0.0, 0.0, 0.0]`  
 * `inner_radius` : 
@@ -56,9 +59,7 @@ It is possible to have multiple entries of the same type in the `extensions` arr
   > default: `ONCE`
 
 `outer_radius` and `inner_radius` are available for every type of extension.  
-They are usually used to specify the area around the location, where the recipe was executed.  
-That area can be used to find players, spawn mobs, etc.  
-The implementation depends solely on the type of extension.
+
 
 # Included Extensions
 * [Command](./Result-Extension-|-Command)
