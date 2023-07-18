@@ -1,17 +1,31 @@
-Extensions run actions when a recipe is completed.  
-A player is not required for actions to execute, that means they can be executed by crafting, cooking/smelting, smithing, anvil, brewing, and cauldron recipes.  
+Extensions run actions when a recipe is completed or a result is collected.  
+
+A player is not required for actions to execute.  
+Which means they can be executed by 
+* Crafting, 
+* Cooking/Smelting, 
+* Smithing, 
+* Anvil, 
+* Brewing,
+* and Cauldron recipes 
+
 The recipes that do not support extensions are Stonecutter and Campfire recipes.
 
-# JSON Structure
-```json5
-{
-    "extensions" : [
+
+
+## Settings
+```hocon
+result {
+    items: [ /*...*/ ],
+    tags: [ /*...*/ ],
+    target { /*...*/ },
+    extensions : [
         {   
             //The type of the extension
-            "key": "<namespace>:<key>", 
+            key: "<namespace>:<key>", 
             //The range of the action (see type specific implementation)
-            "outer_radius": [0.0, 0.0, 0.0],
-            "inner_radius": [0.0, 0.0, 0.0],
+            outer_radius: [0.0, 0.0, 0.0],
+            inner_radius: [0.0, 0.0, 0.0],
             //...other type specific settings
         },
         //more extensions
@@ -21,6 +35,25 @@ The recipes that do not support extensions are Stonecutter and Campfire recipes.
 ```
 Each Extension has its unique NamespacedKey (`key`) that specifies the type.  
 It is possible to have multiple entries of the same type in the `extensions` array.   
+
+## Properties  
+* `key` : 
+  > The type of the extension to use.  
+  > **required**
+* `outer_radius` : 
+  > Specifies the outer range of the extension, in blocks [x, y, z], where it looks for players.  
+  > Usually used for workstations without a specific player interaction, e.g. Furnaces  
+  > default: `[0.0, 0.0, 0.0]`  
+* `inner_radius` : 
+  > Specifies the inner range of the extension, in blocks [x, y, z], where it should not look for players.  
+  > Can be used in combination with `outer_range` to specify an torus like area, where it looks for players.   
+  > Usually used for workstations without a specific player interaction, e.g. Furnaces  
+  > default: `[0.0, 0.0, 0.0]`  
+* `executionType` : 
+  > Specifies how often the extension should run if a recipe is completed.  
+  > `ONCE` = Runs the extension only once.  
+  > `BULK` = Runs the extension for each single recipe when bulk crafting.    
+  > default: `ONCE`
 
 `outer_radius` and `inner_radius` are available for every type of extension.  
 They are usually used to specify the area around the location, where the recipe was executed.  
