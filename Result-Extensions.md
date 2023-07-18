@@ -58,8 +58,6 @@ It is possible to have multiple entries of the same type in the `extensions` arr
   > `BULK` = Runs the extension for each single recipe when bulk crafting.    
   > default: `ONCE`
 
-`outer_radius` and `inner_radius` are available for every type of extension.  
-
 
 # Included Extensions
 * [Command](./Result-Extension-|-Command)
