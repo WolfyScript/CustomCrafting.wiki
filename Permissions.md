@@ -11,13 +11,12 @@
 Gives permission for everything.  
 
 ## Workstations
-`customcrafting.workstation.*`  
-Gives access to all workstation features.  
+`customcrafting.workstation.*` - Gives access to all workstation features.  
+`customcrafting.inv.cauldron.*` - Permission to open the cauldron GUI  
 ### Cauldron
-`customcrafting.workstation.cauldron.*`  
-Gives access to all cauldron workstation features.  
-`customcrafting.workstation.cauldron.interact` (default: `true`)  
-Permission to interact and open the cauldron GUI  
+`customcrafting.workstation.cauldron.*` - Gives access to all cauldron workstation features.   
+`customcrafting.workstation.cauldron.interact` (default: `true`) - Permission to interact  
+
 
 ## Update Notification
 `customcrafting.update_check` (default: `op`)  
