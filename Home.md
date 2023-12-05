@@ -29,15 +29,16 @@ Since version 1.7.x, CC requires at least Java 16 to run.
 For other versions, see table below:
 |Minecraft version| Java Version | CustomCrafting | WolfyUtilities |
 | :-------------: | :----------: | :------------: | :------------: |
+| 1.20.x          | Java 17      | Latest         | Latest         |
 | 1.19.x          | Java 17      | Latest         | Latest         |
 | 1.18.x          | Java 17      | Latest         | Latest         |
 | 1.17.x          | Java 16      | Latest         | Latest         |
-| 1.16.           | Java 16      | Latest         | Latest         |
-|                 | Java 8       | [1.6.6.0.1](https://www.spigotmc.org/resources/55883/download?version=403951)     | [1.6.4.2](https://www.spigotmc.org/resources/64124/download?version=400169)        |
+| 1.16.5   <br> * when encountering issues, <br> try older versions        | Java 16      | [4.16.8.5](https://modrinth.com/plugin/customcrafting/version/4.16.8.5)*         | [4.16.14.1](https://modrinth.com/plugin/wolfyutils/version/4.16.14.1)*        |
+| ≤ 1.16.4       | Java 8       | [1.6.6.0.1](https://www.spigotmc.org/resources/55883/download?version=403951)     | [1.6.4.2](https://www.spigotmc.org/resources/64124/download?version=400169)        |
 | 1.15.x          | Java 8       | [1.6.6.0.1](https://www.spigotmc.org/resources/55883/download?version=403951) | [1.6.4.2](https://www.spigotmc.org/resources/64124/download?version=400169) |
 
 To install it, put the jar files of CustomCrafting and WolfyUtilities into your `plugins` folder and start your server. 
 
 ### Minecraft <1.14 notice
-It is recommended to always keep up with the latest Spigot builds and Minecraft updates. CustomCrafting will always try to support the 3 most recent Minecraft versions. That means currently are 1.16, 1.17, 1.18 and 1.19 actively supported.  
+It is recommended to always keep up with the latest Spigot builds and Minecraft updates. CustomCrafting will always try to support the 3 most recent Minecraft versions. That means currently are 1.17, 1.18, 1.19, and 1.20 actively supported.  
 The latest version will get most of the features, while older supported versions might have limited features.
