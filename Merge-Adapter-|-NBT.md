@@ -18,44 +18,26 @@ That NBTCompound is then merged with the NBT of the result.
 ```
 
 ### Examples:
-#### Select all the NBT
+#### Copies all the NBT
 ```hocon
-target {
-  mergeOptions: [
-    {
-      slots: [ 1 ]
-      adapters: [
-        {
-          key: "customcrafting:nbt/merge"
-          query {
-            includeAll: true
-          }
-        }
-      ]
-    }
-  ]
+{
+  key: "customcrafting:nbt/merge"
+  query {
+    includeAll: true
+  }
 }
 ```
 
-#### Selects Leather armor color, Custom model data, and all attribute modifiers
+#### Copies Leather armor color, Custom model data, and all attribute modifiers
 ```hocon
-target {
-  mergeOptions: [
-    {
-      slots: [ 1 ]
-      adapters: [
-        {
-          key: "customcrafting:nbt/merge"
-          query {
-            display { 
-              color: true // Selects the Leather Armor Color
-            }
-            CustomModelData: true // Selects the CustomModelData
-            AttributeModifiers: true // Selects all Attribute Modifiers
-          }
-        }
-      ]
+{
+  key: "customcrafting:nbt/merge"
+  query {
+    display { 
+      color: true // Selects the Leather Armor Color
     }
-  ]
+    CustomModelData: true // Selects the CustomModelData
+    AttributeModifiers: true // Selects all Attribute Modifiers
+  }
 }
 ```
