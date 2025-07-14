@@ -4,6 +4,15 @@
 
 # Welcome to the CustomCrafting Wiki
 
+> [!warning]
+> The current focus of development is on **v5**, which will present the **next major version of CustomCrafting**.
+> 
+> Rewritten in Kotlin for Modded Minecraft, with cross-platform support.
+> 
+> You can read [**more about the Roadmap here**](https://github.com/WolfyScript/CustomCrafting/wiki/v5-Update-Info-&-Roadmap)
+> 
+
+
 ## Editions
 CustomCrafting at its base is open-source, so if you know how, there is nothing preventing you from building it yourself.  
 Please remember that this and other projects are a lot of work, and I am happy about any donation.  
