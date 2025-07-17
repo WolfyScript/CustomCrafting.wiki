@@ -14,7 +14,7 @@ This comes with a variety of new challenges, so going forward CustomCrafting (an
 
 ### TLDR
 * CustomCrafting v5 should be considered a mod now, and uses Minecraft internals directly
-* Only supports the latest Minecraft version, including Minor versions (Version Drops)
+* Only supports the latest Minecraft version, including Minor versions (Feature Drops)
 * Requires the scafall library/mod
 * Provides a cross-platform API
 
@@ -25,13 +25,13 @@ Points in the Roadmap may change any time, as I figure out the requirements of e
 > [!note]
 > The alpha and beta phases may take quite a while. So starting with v5, I'll use a custom style of versioning. This means I can increase the version numbers like normally and can keep the meaning of breaking changes etc. even within the alpha and beta stage.
 >   
-> You'll see versions in the style of `a5.x.y.z` or for scafall `a0.x.y.z`.   
+> You'll see versions in the style of `5.ax.y.z` or for scafall `a0.x.y.z`.   
 > The versions have the same meaning as in Epoch-versioning:  
 > > First number = Epoch, x = Major version, y = Minor version, z = Patch version.
 > 
-> The prefix in front means the **entire** version is still in the alpha phase!  
+> The prefix infront means the **entire** version is still in the alpha phase!  
+> The prefix infront of the Major, means any major, minor, or patch is in alpha, so basically that v5 is in alpha.  
 > 
-> _In theory an alpha, beta, or lts prefix may be added to any number, but I'll explain that when needed in the future_
 > 
 
 ### Alpha
@@ -46,7 +46,7 @@ By the end of alpha everything except the editor should be working across platfo
 * [ ] - Basic Spigot implementation (WIP)
   * [x] - Make Recipes work on Spigot (untested though)
   * [ ] - Design Command structure
-* [ ] - Other ResourceLoader Destinations Implementation (e.g. SQL) 
+* [x] - Other ResourceLoader Destinations Implementation (e.g. SQL) 
 
 #### Stage 1
 * Compatibility with third-party Items and ItemStacks
