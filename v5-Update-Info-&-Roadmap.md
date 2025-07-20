@@ -43,14 +43,15 @@ By the end of alpha everything except the editor should be working across platfo
 * [x] - Initial Recipe structure and Features
 * [x] - Basic resource loading/reloading (deserialization)
 * [x] - Recipe Common Implementation
-* [ ] - Basic Spigot implementation (WIP)
+* [x] - Basic Spigot implementation (WIP)
   * [x] - Make Recipes work on Spigot (untested though)
-  * [ ] - Design Command structure
+  * [x] - Design Command structure
 * [x] - Other ResourceLoader Destinations Implementation (e.g. SQL) 
 
 #### Stage 1
 * Compatibility with third-party Items and ItemStacks
 * Figure out a Dependency system for loading recipes
+* Rethink the inner-jar system. Do we need it? Is there a better way to handle libs?
 * Expand to other platforms (Fabric, Sponge)
 
 #### Stage 2
