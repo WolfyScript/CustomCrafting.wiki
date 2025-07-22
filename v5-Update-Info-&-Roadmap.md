@@ -1,15 +1,12 @@
 ## What is different in v5?
 v5 is a complete rewrite & redesign of the entire plugin and recipe structure. It adds features and improvements not feasible in v4.  
-With v5, CustomCrafting has now transformed into a mod instead of a plugin. 
-Plugins mostly use the API provided by the platform, for example Spigot, and don't require as many frequent updates to stay compatible with Minecraft updates, 
-Mods on the other hand are very reliant on the Minecraft implementation as they access it directly. 
+With v5, CustomCrafting has now transformed into a mod instead of a plugin.
 
-Minecraft has changed a lot and new modding/plugin platforms have emerged or separated themselves from their original project (like Paper).  
-Spigot and its forks of it are no longer the only platforms out there. It's now a major task to make plugins multi-platform.   
-At this point, APIs are no longer as useful, therefore v5 focuses on the Minecraft internals instead of platform specific APIs.
+In recent times, Minecraft has changed a lot, new modding/plugin platforms have emerged or separated themselves from their original project (like Paper). It's now a major task to make plugins multi-platform.   
 
-In order to keep compatibility, the goal of v5 is to integrate into each platform as best as possible (like Events, Listeners, Third-party Plugins/Mods), while keeping most of its codebase independent.   
-That is where scafall comes in. Scafall allows for the creation of cross-platform APIs, which other mods and plugins may use, and makes it easier to link platform specific implementations.  
+Therefore, v5 focuses on the Minecraft internals instead of platform specific APIs. In order to keep compatibility, the goal of v5 is to integrate into each platform as best as possible (like Events, Listeners, Third-party Plugins/Mods), while keeping most of its codebase independent.   
+That is where scafall comes in. Scafall allows for the creation of cross-platform APIs, which other mods and plugins may use, and makes it easier to link platform specific implementations together.
+
 This comes with a variety of new challenges, so going forward CustomCrafting (and scafall) will only support the latest Minecraft version, including minor versions (feature drops)!
 
 ### TLDR
