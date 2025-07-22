@@ -49,9 +49,9 @@ By the end of alpha everything except the editor should be working across platfo
 * [x] - Other ResourceLoader Destinations Implementation (e.g. SQL) 
 
 #### Stage 1
+* Rethink the inner-jar system. Do we need it? Is there a better way to handle libs?
 * Compatibility with third-party Items and ItemStacks
 * Figure out a Dependency system for loading recipes
-* Rethink the inner-jar system. Do we need it? Is there a better way to handle libs?
 * Expand to other platforms (Fabric, Sponge)
 
 #### Stage 2
