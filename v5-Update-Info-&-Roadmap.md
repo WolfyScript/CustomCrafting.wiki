@@ -49,7 +49,7 @@ By the end of alpha everything except the editor should be working across platfo
 * [x] - ~Rethink the inner-jar system. Do we need it? Is there a better way to handle libs?~ Removed inner-jar system
 * [ ] - Compatibility with third-party Items and ItemStacks
 * [x] - Figure out a Dependency system for loading recipes
-* [ ] - Expand to other platforms (Fabric, Sponge)
+* [x] - Expand to other platforms (Fabric, ~Sponge~)
   * [x] - Fabric
 
 #### Stage 2
