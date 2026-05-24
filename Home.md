@@ -19,6 +19,14 @@ Please remember that this and other projects are a lot of work, and I am happy a
 Through donating, you get access to frequent pre-build jars and priority support (if necessary, like if there are lots of issues, etc.).  
 The way you would like to support my projects depends on your choice. Either via a one time donation on Spigot, monthly pledge on Patreon, or even both, you can decide.<br>
 
+> [!warning]
+> **v5** is going to go back to a Free for all solution, with updates only supporting the latest Minecraft version.   
+> Benefits for the existing & future Premium owners are being evaluated, for example extended lts support.
+> 
+
+<details>
+<summary>The old Editons schedule</summary>
+
 Here is a small table to compare the versions:
 |           | Free | Premium <br>(Spigot) | Premium <br>(Patreon) | Build-It-Yourself |
 | :-------: | :----: | :-----: | :-----: | :-----: |
