@@ -21,14 +21,6 @@ Points in the Roadmap may change any time, as I figure out the requirements of e
 
 > [!note]
 > The alpha and beta phases may take quite a while. So starting with v5, I'll use a custom style of versioning. This means I can increase the version numbers like normally and can keep the meaning of breaking changes etc. even within the alpha and beta stage.
->   
-> You'll see versions in the style of `5.ax.y.z` or for scafall `a0.x.y.z`.   
-> The versions have the same meaning as in Epoch-versioning:  
-> > First number = Epoch, x = Major version, y = Minor version, z = Patch version.
-> 
-> The prefix infront means the **entire** version is still in the alpha phase!  
-> The prefix infront of the Major, means any major, minor, or patch is in alpha, so basically that v5 is in alpha.  
-> 
 > 
 
 ### Alpha
@@ -48,20 +40,22 @@ By the end of alpha everything except the editor should be working across platfo
 #### Stage 1
 * [x] - ~Rethink the inner-jar system. Do we need it? Is there a better way to handle libs?~ Removed inner-jar system
 * [ ] - Compatibility with third-party Items and ItemStacks
+  * [x] - Compatibility implemented but untested
 * [x] - Figure out a Dependency system for loading recipes
 * [x] - Expand to other platforms (Fabric, ~Sponge~)
   * [x] - Fabric
 
 #### Stage 2
-* Finalize platform implementations
-* Recipes work reliably across platforms (behaviour similar as possible)
-* Recipes are loaded properly across platforms
+* [ ] - Finalize platform implementations
+  * [ ] - Recipes work reliably across platforms (behaviour similar as possible)
+    * [x] - They work across platforms but consistency between platforms untested
+  * [x] - Recipes are loaded properly across platforms
 
 #### Stage 3
-* Recipe (and Item Ref) Serialization
-* Storing in destinations
-* Backup system
-* Recipes are properly serialized and deserialized
+* [x] - Recipe (and Item Ref) Serialization
+* [x] - Storing in destinations
+* [x] - Backup system
+* [x] - Recipes are properly serialized and deserialized
 
 
 
